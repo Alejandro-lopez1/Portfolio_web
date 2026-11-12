@@ -35,6 +35,16 @@ const projects = [
     icon: '🎓',
     featured: false,
   },
+  {
+    title: 'Popé: Tienda de productos de limpieza',
+    description:
+      'E-commerce MVP para un comercio independiente de productos de limpieza (sin local físico). Catálogo público + panel administrativo mobile-first.',
+    stack: ['Django', 'Django REST Framework', 'React', 'TypeScript', 'Vite', 'TailwindCSS', 'PostgreSQL', 'Docker'],
+    github: 'https://github.com/Alejandro-lopez1/tienda-pope',
+    demo: null,
+    icon: '🏡',
+    featured: true,
+  },
 ]
 
 const containerVariants = {
