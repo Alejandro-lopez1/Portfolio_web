@@ -75,7 +75,7 @@ export default function Hero() {
                   transition={{ duration: 0.4, delay: 0.42 }}
                   className="text-[15px] sm:text-base text-retro-muted leading-relaxed mb-5 max-w-2xl"
                 >
-                  Diseño y desarrollo aplicaciones web para [COMPLETAR: tipo de cliente] que necesitan [COMPLETAR: problema que resolvés], con foco en [COMPLETAR: resultado concreto, ej. ordenar procesos / ahorrar tiempo / vender más].
+                  Diseño y desarrollo aplicaciones web para emprendedores y comerciantes que necesitan optimizar sus procesos y aumentar sus ventas, con foco en ahorrar tiempo y dinero.
                 </motion.p>
 
                 <motion.div
@@ -121,7 +121,7 @@ export default function Hero() {
                     Ir al contacto
                   </a>
                   <span aria-hidden="true" className="text-retro-border">•</span>
-                  <span className="leading-relaxed">[COMPLETAR: ciudad/país o remoto]</span>
+                  <span className="leading-relaxed">Posadas, Misiones, Argentina</span>
                 </motion.div>
               </div>
             </div>

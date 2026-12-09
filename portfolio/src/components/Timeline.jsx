@@ -10,8 +10,6 @@ const timelineData = [
     company: 'ITEC N°1',
     description:
       'Formación en análisis de sistemas, bases de datos, ingeniería de software y metodologías ágiles.',
-    evidence:
-      'Evidencia: [COMPLETAR: materias/proyectos académicos relevantes o estado de avance].',
   },
   {
     year: '2022 - Actualidad',
@@ -20,8 +18,6 @@ const timelineData = [
     company: 'Proyectos propios y para clientes',
     description:
       'Desarrollo de aplicaciones web con React, Django/FastAPI y PostgreSQL, desde el relevamiento hasta el deploy.',
-    evidence:
-      'Evidencia: [COMPLETAR: cantidad de proyectos / tipo de entregas / link a caso destacado].',
   },
   {
     year: '2024 - Actualidad',
@@ -30,8 +26,6 @@ const timelineData = [
     company: 'Proyectos y formación',
     description:
       'Análisis y visualización de datos con Python, SQL y herramientas de reporte para apoyar decisiones.',
-    evidence:
-      'Evidencia: [COMPLETAR: dashboards/reportes realizados o problema resuelto con datos].',
   },
   {
     year: '2024 - Actualidad',
@@ -40,8 +34,6 @@ const timelineData = [
     company: 'Negocios propios',
     description:
       'Gestión de operaciones comerciales (inventario, proveedores, atención al cliente) en emprendimientos propios.',
-    evidence:
-      'Evidencia: [COMPLETAR: qué procesos gestionaste o qué mejoraste concretamente].',
   },
 ]
 
