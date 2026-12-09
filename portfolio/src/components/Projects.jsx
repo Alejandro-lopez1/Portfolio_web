@@ -31,7 +31,7 @@ const projects = [
     status: 'En producción',
     stack: ['React', 'Vite', 'TypeScript', 'Supabase'],
     github: 'https://github.com/Alejandro-lopez1/que-cocino',
-    demo: 'https://que-cocino.pages.app',
+    demo: 'https://que-cocino.pages.dev',
     icon: '🍳',
     featured: true,
   },
