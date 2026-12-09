@@ -21,7 +21,7 @@ export default function Hero() {
         transition={{ duration: 0.5, ease: 'easeOut' }}
         className="relative z-10 w-full max-w-3xl mx-auto"
       >
-        <Window title="Analista de Sistemas - Técnico Programador OS v1.0" className="overflow-visible">
+        <Window title="Analista de Sistemas - Técnico Programador" className="overflow-visible">
           <div className="p-6 sm:p-10">
             <div className="flex flex-col sm:flex-row items-center gap-8">
               <motion.div

@@ -7,7 +7,7 @@ const highlights = [
     icon: '💻',
     title: 'Desarrollador Fullstack',
     description:
-      'React, Django, APIs, bases de datos — de la idea al deploy.',
+      'Java, React, Django, APIs, bases de datos — de la idea al deploy.',
   },
   {
     icon: '📊',
@@ -28,7 +28,7 @@ export default function About() {
     <Section
       id="about"
       title="Sobre mí"
-      subtitle="No vengo solo de la academia. He construido negocios desde cero, atendido clientes, y aprendido que el software vale cuando resuelve problemas reales."
+      subtitle="Mis conocimientos no son solo académicos. He construido negocios desde cero, atendido clientes, y aprendido que el software vale cuando resuelve problemas reales."
     >
       <div className="grid md:grid-cols-2 gap-8 items-start">
         <motion.div
@@ -42,7 +42,7 @@ export default function About() {
               <p className="text-sm text-retro-text leading-relaxed">
                 Soy estudiante de análisis de sistemas con experiencia como
                 desarrollador fullstack, analista de datos y emprendedor. He
-                trabajado con tecnologías modernas como React, Django, FastAPI
+                trabajado con tecnologías como Java, React, Django, FastAPI
                 y PostgreSQL, y también sé lo que es gestionar un inventario,
                 negociar con proveedores y mantener un negocio a flote.
               </p>
@@ -52,7 +52,7 @@ export default function About() {
                 por qué un cliente necesita tal funcionalidad.
               </p>
               <p className="text-sm text-retro-muted leading-relaxed">
-                Actualmente estoy realizando proyectos freelance y buscando oportunidades para aplicar mis habilidades en entornos reales, donde pueda seguir aprendiendo y aportando valor.
+                Actualmente estoy realizando proyectos de manera freelance y buscando oportunidades para aplicar mis habilidades en entornos reales, donde pueda seguir aprendiendo y aportando valor.
               </p>
             </div>
           </Window>

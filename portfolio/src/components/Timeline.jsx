@@ -5,31 +5,31 @@ import Section from './ui/Section'
 const timelineData = [
   {
     year: '2025 - Actualidad',
-    title: 'Estudiante de Análisis de Sistemas',
-    company: 'Universidad',
+    title: 'Estudiante de la Tecnicatura Superior en Programación y Análisis de Sistemas',
+    company: 'ITEC N°1',
     description:
-      'Formación en análisis de sistemas, bases de datos, ingeniería de software y metodologías ágiles.',
-  },
-  {
-    year: '2022 - Actualidad',
-    title: 'Desarrollador Fullstack',
-    company: 'Proyectos personales',
-    description:
-      'Desarrollo de MotoFix (PWA) y Backoffice Académico. Stack: React, Django REST, PostgreSQL, Docker.',
+      'Formación en análisis de sistemas, bases de datos, ingeniería de software, metodologías ágiles y programación.',
   },
   {
     year: '2024 - Actualidad',
     title: 'Analista de Datos',
     company: 'Proyectos y formación',
     description:
-      'Trabajo con Python, SQL, Pandas, NumPy y herramientas de visualización para toma de decisiones.',
+      'Análisis de datos con Python, SQL y Excel. Creación de dashboards y reportes para la toma de decisiones.',
   },
   {
     year: '2024 - Actualidad',
     title: 'Emprendedor',
     company: 'Negocios propios',
     description:
-      'Gestión de hamburguesería y taller de motos. Inventario, proveedores, atención al cliente y operaciones.',
+      'Gestión de hamburguesería, taller de motos, tienda de bebidas, imprenta-fotocopiadora. Inventario, proveedores, atención al cliente y operaciones.',
+  },
+  {
+    year: '2022 - Actualidad',
+    title: 'Desarrollador Fullstack',
+    company: 'Proyectos personales',
+    description:
+      'Desarrollo de aplicaciones web con React, Django, FastAPI y PostgreSQL. Desde la idea hasta el despliegue, incluyendo diseño, desarrollo y mantenimiento.',
   },
 ]
 
