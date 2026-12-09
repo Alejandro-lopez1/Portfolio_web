@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 import Window from './ui/Window'
 import PixelButton from './ui/PixelButton'
 
-const tags = ['Python', 'Java', 'SQL']
+const tags = ['React', 'TypeScript', 'Django', 'Python', 'PostgreSQL', 'SQL']
 
 export default function Hero() {
   return (
@@ -21,7 +21,7 @@ export default function Hero() {
         transition={{ duration: 0.5, ease: 'easeOut' }}
         className="relative z-10 w-full max-w-3xl mx-auto"
       >
-        <Window title="Analista de Sistemas - Técnico Programador" className="overflow-visible">
+        <Window title="Desarrollador Fullstack & Analista de Sistemas" className="overflow-visible">
           <div className="p-6 sm:p-10">
             <div className="flex flex-col sm:flex-row items-center gap-8">
               <motion.div
@@ -41,22 +41,40 @@ export default function Hero() {
               </motion.div>
 
               <div className="text-center sm:text-left flex-1 min-w-0">
+                <motion.p
+                  initial={{ opacity: 0, y: 16 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.4, delay: 0.25 }}
+                  className="text-[11px] font-pixel uppercase tracking-[0.2em] text-retro-muted mb-2"
+                >
+                  Disponible para proyectos
+                </motion.p>
+
                 <motion.h1
                   initial={{ opacity: 0, y: 16 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.4, delay: 0.3 }}
                   className="text-3xl sm:text-4xl lg:text-5xl font-bold text-retro-text leading-tight mb-2"
                 >
-                  Alejandro Lopez
+                  Alejandro López
                 </motion.h1>
 
                 <motion.p
                   initial={{ opacity: 0, y: 16 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.4, delay: 0.4 }}
-                  className="text-brand-400 font-pixel font-medium text-sm sm:text-base mb-4"
+                  className="text-brand-400 font-pixel font-medium text-sm sm:text-base mb-3"
                 >
-                  Analista de Sistemas- Técnico Programador
+                  Desarrollador Fullstack &amp; Analista de Sistemas
+                </motion.p>
+
+                <motion.p
+                  initial={{ opacity: 0, y: 16 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.4, delay: 0.45 }}
+                  className="text-sm text-retro-muted leading-relaxed mb-4 max-w-xl"
+                >
+                  Diseño y desarrollo aplicaciones web para [COMPLETAR: tipo de cliente] que necesitan [COMPLETAR: problema que resolvés], con foco en [COMPLETAR: resultado concreto, ej. ordenar procesos / ahorrar tiempo / vender más].
                 </motion.p>
 
                 <motion.div
@@ -81,12 +99,28 @@ export default function Hero() {
                   transition={{ duration: 0.4, delay: 0.6 }}
                   className="flex flex-col sm:flex-row gap-3 justify-center sm:justify-start"
                 >
-                  <PixelButton href="#services" variant="primary" size="md">
-                    Ver Servicios
+                  <PixelButton href="#contact" variant="primary" size="md">
+                    Contactame
                   </PixelButton>
                   <PixelButton href="#projects" variant="secondary" size="md">
-                    Ver Proyectos
+                    Ver proyectos
                   </PixelButton>
+                </motion.div>
+
+                <motion.div
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  transition={{ duration: 0.4, delay: 0.7 }}
+                  className="mt-4 flex items-center justify-center sm:justify-start gap-3 text-[11px] font-pixel text-retro-muted"
+                >
+                  <a
+                    href="#contact"
+                    className="hover:text-brand-400 transition-colors underline underline-offset-2"
+                  >
+                    Ir al contacto
+                  </a>
+                  <span aria-hidden="true">·</span>
+                  <span>[COMPLETAR: ciudad/país o remoto]</span>
                 </motion.div>
               </div>
             </div>

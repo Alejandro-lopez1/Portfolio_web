@@ -106,43 +106,57 @@ const categories = [
     icon: 'react',
     label: 'Frontend',
     color: 'brand',
-    items: ['JavaScript', 'TypeScript', 'React', 'Vite', 'Tailwind CSS', 'Framer Motion'],
+    items: ['React', 'TypeScript', 'JavaScript', 'Vite', 'Tailwind CSS'],
   },
   {
     id: 'backend',
     icon: 'django',
     label: 'Backend',
     color: 'deep',
-    items: ['Python', 'Django', 'Django REST Framework', 'FastAPI', 'Java', 'Spring Boot'],
+    items: ['Python', 'Django', 'Django REST Framework', 'FastAPI', 'Java'],
   },
   {
     id: 'data',
     icon: 'database',
-    label: 'Data',
+    label: 'Datos',
     color: 'brand',
-    items: ['Excel', 'Power BI','MySQL', 'PostgreSQL', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'DBeaver', 'phpMyAdmin'],
+    items: ['PostgreSQL', 'MySQL', 'SQL', 'Pandas'],
   },
   {
     id: 'devops',
     icon: 'docker',
-    label: 'DevOps',
+    label: 'Entrega & tooling',
     color: 'outline',
-    items: ['Git','Docker', 'Linux', 'SSH', 'Jira'],
+    items: ['Git/GitHub', 'Docker', 'Linux'],
   },
-  {
-    id: 'tools',
-    icon: 'git',
-    label: 'Herramientas',
-    color: 'mint',
-    items: ['Git/GitHub', 'GitHub Copilot', 'BI', 'OpenCode', 'Ollama', 'IntelliJ IDEA', 'VS Code', 'Postman', 'Figma', 'Canva'],
-  },
-  {
-    id: 'analysis',
-    icon: 'chart',
-    label: 'Análisis',
-    color: 'brand',
-    items: ['Trello', 'Jira', 'Obsidian', 'Draw.io', 'Lucidchart', 'Miro', 'Notion'],
-  },
+]
+
+const alsoKnow = [
+  'Spring Boot',
+  'Excel',
+  'Power BI',
+  'NumPy',
+  'Matplotlib',
+  'Seaborn',
+  'DBeaver',
+  'phpMyAdmin',
+  'SSH',
+  'Jira',
+  'Trello',
+  'Postman',
+  'Figma',
+  'Canva',
+  'Obsidian',
+  'Draw.io',
+  'Lucidchart',
+  'Miro',
+  'Notion',
+  'GitHub Copilot',
+  'OpenCode',
+  'Ollama',
+  'IntelliJ IDEA',
+  'VS Code',
+  'Framer Motion',
 ]
 
 function SkillBadge({ name, color }) {
@@ -171,9 +185,9 @@ export default function Skills() {
     <Section
       id="skills"
       title="Skills"
-      subtitle="Tecnologías y herramientas con las que trabajo día a día"
+      subtitle="Stack principal para el rol que ofrezco hoy. El resto lo uso según el proyecto."
     >
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-2 gap-4">
         {categories.map((cat, i) => (
           <motion.div
             key={cat.id}
@@ -185,9 +199,14 @@ export default function Skills() {
           >
             <div className="flex items-center gap-3 mb-4">
               <PixelIcon name={cat.icon} size={36} />
-              <h3 className="text-sm font-semibold text-retro-text font-sans">
-                {cat.label}
-              </h3>
+              <div>
+                <p className="text-[9px] font-pixel uppercase tracking-[0.18em] text-brand-400">
+                  Stack principal
+                </p>
+                <h3 className="text-sm font-semibold text-retro-text font-sans">
+                  {cat.label}
+                </h3>
+              </div>
             </div>
             <div className="flex flex-wrap gap-1.5">
               {cat.items.map((skill) => (
@@ -197,6 +216,23 @@ export default function Skills() {
           </motion.div>
         ))}
       </div>
+
+      <motion.div
+        initial={{ opacity: 0, y: 16 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.35, delay: 0.1 }}
+        className="mt-6 bg-retro-surface/60 rounded-mac border border-retro-border p-5"
+      >
+        <p className="text-[10px] font-pixel uppercase tracking-[0.18em] text-retro-muted mb-3">
+          También uso / conozco
+        </p>
+        <div className="flex flex-wrap gap-1.5">
+          {alsoKnow.map((skill) => (
+            <SkillBadge key={skill} name={skill} color="outline" />
+          ))}
+        </div>
+      </motion.div>
     </Section>
   )
 }

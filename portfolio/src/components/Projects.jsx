@@ -4,56 +4,64 @@ import Badge from './ui/Badge'
 import PixelButton from './ui/PixelButton'
 import Window from './ui/Window'
 
+// Nota (para el autor): se destaca "Navaja" por estar terminado y tener demo estable.
+// Si preferís destacar otro proyecto, cambiá `featured: true` al proyecto elegido.
 const projects = [
-  {
-    title: 'MotoFix',
-    description:
-      'PWA de gestión integral para talleres mecánicos. Incluye control de inventario, órdenes de reparación, historial de clientes y notificaciones. Arquitectura modular con frontend en React/Vite y backend en Django REST Framework con PostgreSQL. EN MANTENIMIENTO.',
-    stack: ['React', 'Vite', 'PWA', 'Django REST', 'PostgreSQL', 'Docker', 'Nginx'],
-    github: 'https://github.com/Alejandro-lopez1/MotoFix',
-    demo: 'https://motofix-frontend.onrender.com',
-    icon: '🔧',
-    featured: true,
-  },
   {
     title: 'Navaja',
     description:
-      'Sistema mobile-first para administrar la agenda, caja y comisiones de una barbería. Permite gestionar turnos y descuentos, registrar el medio de pago utilizado y consultar reportes. No procesa pagos.',
-    stack: ['Next.js 15', 'React 19', 'TypeScript','Tailwind CSS', 'Google Sheets API v4', 'Zod'],
+      'Sistema mobile-first para administrar agenda, caja y comisiones de una barbería. Permite gestionar turnos, registrar descuentos y medios de pago, y consultar reportes (no procesa pagos).',
+    problem:
+      'Objetivo: centralizar la operación diaria de la barbería (turnos y caja) en una sola herramienta simple de usar.',
+    role: 'Desarrollo fullstack, diseño de UI y deploy.',
+    status: 'Demo',
+    stack: ['Next.js 15', 'React 19', 'TypeScript', 'Tailwind CSS', 'Google Sheets API'],
     github: 'https://github.com/Alejandro-lopez1/navaja-barberia',
     demo: 'https://barberia-sandy-six.vercel.app/',
     icon: '💈',
     featured: true,
   },
   {
+    title: 'Popé: Tienda de productos de limpieza',
+    description:
+      'E-commerce MVP para un comercio independiente de productos de limpieza sin local físico, con catálogo público y panel administrativo mobile-first.',
+    problem:
+      'Objetivo: digitalizar el catálogo y la gestión de productos/pedidos para vender y administrar sin depender de un local físico.',
+    role: 'Desarrollo fullstack (frontend, backend y modelo de datos).',
+    status: 'En desarrollo',
+    stack: ['Django', 'Django REST Framework', 'React', 'TypeScript', 'PostgreSQL'],
+    github: 'https://github.com/Alejandro-lopez1/tienda-pope',
+    demo: null,
+    icon: '🏡',
+    featured: false,
+  },
+  {
+    title: '¿Qué Cocino?',
+    description:
+      'Aplicación web que sugiere recetas según ingredientes disponibles, con filtros por tipo de comida, dificultad y tiempo de preparación.',
+    problem:
+      'Objetivo: resolver la decisión diaria de qué cocinar aprovechando ingredientes disponibles y preferencias del usuario.',
+    role: 'Desarrollo frontend e integración con base de datos.',
+    status: 'En desarrollo',
+    stack: ['React', 'Vite', 'TypeScript', 'Supabase'],
+    github: 'https://github.com/Alejandro-lopez1/que-cocino',
+    demo: null,
+    icon: '🍳',
+    featured: false,
+  },
+  {
     title: 'Backoffice Académico',
     description:
-      'Sistema de gestión universitaria desarrollado en Java con Spring Boot. Proyecto grupal que implementa CRUD de estudiantes, cursos, inscripciones y generación de reportes académicos con autenticación por roles.',
+      'Sistema de gestión universitaria con CRUD de estudiantes, cursos e inscripciones, reportes académicos y autenticación por roles.',
+    problem:
+      'Objetivo: centralizar la administración académica en un sistema con roles y trazabilidad de la información.',
+    role: 'Desarrollo backend en proyecto grupal (módulos CRUD y lógica de negocio).',
+    status: 'En desarrollo',
     stack: ['Java', 'Spring Boot', 'MySQL', 'Maven'],
     github: 'https://github.com/Alejandro-lopez1/Backoffice',
     demo: null,
     icon: '🎓',
     featured: false,
-  },
-  {
-    title: 'Popé: Tienda de productos de limpieza',
-    description:
-      'E-commerce MVP para un comercio independiente de productos de limpieza (sin local físico). Catálogo público + panel administrativo mobile-first.',
-    stack: ['Django', 'Django REST Framework', 'React', 'TypeScript', 'Vite', 'TailwindCSS', 'PostgreSQL', 'Docker'],
-    github: 'https://github.com/Alejandro-lopez1/tienda-pope',
-    demo: null,
-    icon: '🏡',
-    featured: true,
-  },
-  {
-    title: '¿Qué Cocino?',
-    description:
-      'Aplicación web que sugiere recetas de cocina según los ingredientes disponibles en casa. Permite filtrar por tipo de comida, dificultad y tiempo de preparación. Implementa un algoritmo de recomendación basado en preferencias del usuario.',
-    stack: ['React', 'Vite', 'TypeScript', 'Supabase'],
-    github: 'https://github.com/Alejandro-lopez1/que-cocino',
-    demo: null,
-    icon: '🍳',
-    featured: true,
   },
 ]
 
@@ -69,12 +77,18 @@ const cardVariants = {
   visible: { opacity: 1, y: 0, transition: { duration: 0.4 } },
 }
 
+const statusStyles = {
+  'En producción': 'bg-brand-500/15 text-brand-300 border-brand-500/30',
+  Demo: 'bg-sky-500/10 text-sky-300 border-sky-500/30',
+  'En desarrollo': 'bg-amber-500/10 text-amber-300 border-amber-500/30',
+}
+
 export default function Projects() {
   return (
     <Section
       id="projects"
       title="Proyectos"
-      subtitle="Proyectos reales que reflejan mi experiencia técnica y capacidad de ejecución"
+      subtitle="Casos reales: problema, solución y mi rol. Sin demos rotas."
     >
       <motion.div
         variants={containerVariants}
@@ -94,7 +108,7 @@ export default function Projects() {
                 {project.featured && (
                   <div className="absolute top-3 right-4 z-10">
                     <span className="px-2 py-0.5 text-[9px] font-pixel font-bold bg-brand-500 text-retro-bg rounded-mac">
-                      PROYECTO PRINCIPAL
+                      PROYECTO DESTACADO
                     </span>
                   </div>
                 )}
@@ -104,24 +118,55 @@ export default function Projects() {
                     {project.icon}
                   </div>
                   <div className="flex-1 min-w-0">
-                    <h3 className="text-lg font-bold text-retro-text font-pixel mb-1">
-                      {project.title}
-                    </h3>
+                    <div className="flex flex-wrap items-center gap-2 mb-1">
+                      <h3 className="text-lg font-bold text-retro-text font-pixel">
+                        {project.title}
+                      </h3>
+                      <span
+                        className={`px-2 py-0.5 text-[9px] font-pixel font-medium border rounded-mac ${statusStyles[project.status] || 'bg-white/5 text-retro-muted border-retro-border'}`}
+                      >
+                        {project.status}
+                      </span>
+                    </div>
                     <p className="text-xs text-retro-muted leading-relaxed">
                       {project.description}
                     </p>
                   </div>
                 </div>
 
-                <div className="flex flex-wrap gap-1.5 mb-5">
-                  {project.stack.map((tech) => (
-                    <Badge key={tech} color="gray">
-                      {tech}
-                    </Badge>
-                  ))}
+                <dl className="space-y-2 mb-4 text-xs">
+                  <div className="flex gap-2">
+                    <dt className="shrink-0 font-pixel text-[10px] uppercase tracking-wider text-brand-400 pt-0.5">
+                      Problema
+                    </dt>
+                    <dd className="text-retro-muted leading-relaxed">
+                      {project.problem}
+                    </dd>
+                  </div>
+                  <div className="flex gap-2">
+                    <dt className="shrink-0 font-pixel text-[10px] uppercase tracking-wider text-brand-400 pt-0.5">
+                      Mi rol
+                    </dt>
+                    <dd className="text-retro-muted leading-relaxed">
+                      {project.role}
+                    </dd>
+                  </div>
+                </dl>
+
+                <div className="mb-4">
+                  <p className="text-[10px] font-pixel uppercase tracking-wider text-retro-muted mb-2">
+                    Stack
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {project.stack.map((tech) => (
+                      <Badge key={tech} color="gray">
+                        {tech}
+                      </Badge>
+                    ))}
+                  </div>
                 </div>
 
-                <div className="flex flex-wrap gap-2">
+                <div className="flex flex-wrap items-center gap-2">
                   <PixelButton
                     href={project.github}
                     variant="secondary"
@@ -136,7 +181,7 @@ export default function Projects() {
                     </svg>
                     GitHub
                   </PixelButton>
-                  {project.demo && (
+                  {project.demo ? (
                     <PixelButton
                       href={project.demo}
                       variant="primary"
@@ -151,8 +196,12 @@ export default function Projects() {
                       >
                         <path d="M4 12L12 4M12 4H6M12 4v6" />
                       </svg>
-                      Demo
+                      Ver demo
                     </PixelButton>
+                  ) : (
+                    <span className="text-[10px] font-pixel text-retro-muted px-2 py-1.5 border border-dashed border-retro-border rounded-mac">
+                      Demo: [COMPLETAR: URL o captura]
+                    </span>
                   )}
                 </div>
               </div>

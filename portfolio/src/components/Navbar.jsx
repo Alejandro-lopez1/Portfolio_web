@@ -41,19 +41,26 @@ export default function Navbar() {
             <div className="w-7 h-7 bg-brand-500 rounded-mac flex items-center justify-center">
               <span className="text-retro-bg text-[10px] font-pixel font-bold">AL</span>
             </div>
-            <span className="hidden sm:inline">Analista de Sistemas - Técnico Programador</span>
+            <span className="hidden sm:inline">Alejandro López</span>
           </a>
 
           <div className="hidden lg:flex items-center gap-1">
-            {links.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                className="px-3 py-1.5 text-[13px] font-medium text-retro-muted hover:text-brand-400 hover:bg-brand-50/20 rounded-mac transition-all duration-150"
-              >
-                {link.label}
-              </a>
-            ))}
+            {links.map((link) => {
+              const isContact = link.href === '#contact'
+              return (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  className={
+                    isContact
+                      ? 'ml-2 px-3 py-1.5 text-[13px] font-medium bg-brand-500 text-retro-bg rounded-mac hover:bg-brand-400 transition-all duration-150'
+                      : 'px-3 py-1.5 text-[13px] font-medium text-retro-muted hover:text-brand-400 hover:bg-brand-50/20 rounded-mac transition-all duration-150'
+                  }
+                >
+                  {link.label}
+                </a>
+              )
+            })}
           </div>
 
           <button

@@ -1,21 +1,38 @@
 import { motion } from 'framer-motion'
-import { Github, Linkedin, MapPin } from 'lucide-react'
+import { Github, Linkedin, Mail, MapPin, MessageCircle, Clock } from 'lucide-react'
 import Window from './ui/Window'
 import Section from './ui/Section'
 import ContactForm from './ui/ContactForm'
 
 const contacts = [
   {
+    icon: Mail,
+    label: 'Email',
+    value: 'alejandro.lopez14591@gmail.com',
+    href: 'mailto:alejandro.lopez14591@gmail.com',
+    external: false,
+  },
+  {
     icon: Github,
     label: 'GitHub',
     value: '@Alejandro-lopez1',
     href: 'https://github.com/Alejandro-lopez1',
+    external: true,
   },
   {
     icon: Linkedin,
     label: 'LinkedIn',
     value: 'Alejandro Lopez',
     href: 'https://www.linkedin.com/in/alejandro-lopez-analyst/',
+    external: true,
+  },
+  {
+    icon: MessageCircle,
+    label: 'WhatsApp',
+    value: '[COMPLETAR: número o link de WhatsApp]',
+    href: '[COMPLETAR: https://wa.me/549XXXXXXXXXX]',
+    external: true,
+    placeholder: true,
   },
 ]
 
@@ -24,7 +41,7 @@ export default function Contact({ quoteRequest = { service: '', id: 0 } }) {
     <Section
       id="contact"
       title="Contacto"
-      subtitle="Contame tu idea o proyecto directamente desde el formulario. Te respondo a la brevedad."
+      subtitle="Contame tu proyecto o la vacante que querés cubrir. Te respondo con una propuesta clara."
     >
       <div className="max-w-5xl mx-auto grid lg:grid-cols-2 gap-6 items-start">
         <Window title="contact_info.sh" variant="terminal">
@@ -51,45 +68,73 @@ export default function Contact({ quoteRequest = { service: '', id: 0 } }) {
                 transition={{ delay: 0.2 }}
                 className="pl-4 border-l border-retro-border space-y-2"
               >
-                {contacts.map((item) => (
-                  <a
-                    key={item.label}
-                    href={item.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-3 py-2 px-3 rounded-mac hover:bg-white/5 transition-colors group"
-                  >
-                    <item.icon
-                      size={16}
-                      className="text-brand-400 shrink-0 group-hover:text-brand-300 transition-colors"
-                    />
-                    <div className="min-w-0">
-                      <p className="text-[11px] text-retro-muted font-pixel">
-                        {item.label}
-                      </p>
-                      <p className="text-xs text-retro-text group-hover:text-brand-300 transition-colors truncate">
-                        {item.value}
-                      </p>
-                    </div>
-                  </a>
-                ))}
+                {contacts.map((item) => {
+                  const content = (
+                    <>
+                      <item.icon
+                        size={16}
+                        className="text-brand-400 shrink-0 group-hover:text-brand-300 transition-colors"
+                      />
+                      <div className="min-w-0">
+                        <p className="text-[11px] text-retro-muted font-pixel">
+                          {item.label}
+                        </p>
+                        <p className={`text-xs group-hover:text-brand-300 transition-colors truncate ${item.placeholder ? 'text-retro-muted italic' : 'text-retro-text'}`}>
+                          {item.value}
+                        </p>
+                      </div>
+                    </>
+                  )
+
+                  if (item.placeholder) {
+                    return (
+                      <div
+                        key={item.label}
+                        className="flex items-center gap-3 py-2 px-3 rounded-mac opacity-80"
+                        title="Completá este dato en el código"
+                      >
+                        {content}
+                      </div>
+                    )
+                  }
+
+                  return (
+                    <a
+                      key={item.label}
+                      href={item.href}
+                      target={item.external ? '_blank' : undefined}
+                      rel={item.external ? 'noopener noreferrer' : undefined}
+                      className="flex items-center gap-3 py-2 px-3 rounded-mac hover:bg-white/5 transition-colors group"
+                    >
+                      {content}
+                    </a>
+                  )
+                })}
               </motion.div>
 
               <div className="flex items-center gap-2 pt-2">
                 <span className="text-brand-400">$</span>
                 <span className="text-retro-text flex items-center gap-1.5">
                   <MapPin size={12} className="text-retro-muted" />
-                  Argentina
+                  [COMPLETAR: ciudad, país] (remoto / presencial)
                 </span>
               </div>
 
               <div className="flex items-center gap-2">
                 <span className="text-brand-400">$</span>
-                <span className="text-retro-text">echo &quot;Gracias por visitar&quot;</span>
+                <span className="text-retro-text flex items-center gap-1.5">
+                  <Clock size={12} className="text-retro-muted" />
+                  Tiempo de respuesta: [COMPLETAR: ej. 24–48 hs]
+                </span>
+              </div>
+
+              <div className="flex items-center gap-2">
+                <span className="text-brand-400">$</span>
+                <span className="text-retro-text">echo &quot;Listo para conversar&quot;</span>
               </div>
               <div className="flex items-center gap-2">
                 <span className="text-brand-400">→</span>
-                <span className="text-brand-300">Gracias por visitar</span>
+                <span className="text-brand-300">Listo para conversar</span>
               </div>
 
               <div className="flex items-center gap-2 pt-1">
@@ -103,6 +148,9 @@ export default function Contact({ quoteRequest = { service: '', id: 0 } }) {
         <div id="contact-form" className="scroll-mt-24">
           <Window title="contacto.form">
             <div className="p-5 sm:p-6">
+              <p className="text-xs text-retro-muted mb-4 leading-relaxed">
+                Preferís escribir directo? Usá el email o WhatsApp. Si querés, dejame un mensaje por acá.
+              </p>
               <ContactForm
                 defaultService={quoteRequest.service}
                 requestKey={quoteRequest.id}
@@ -116,7 +164,7 @@ export default function Contact({ quoteRequest = { service: '', id: 0 } }) {
 
       <div className="max-w-5xl mx-auto mt-16 pt-6 border-t border-retro-border">
         <p className="text-center text-retro-muted text-xs">
-          &copy; {new Date().getFullYear()} Alejandro Lopez
+          &copy; {new Date().getFullYear()} Alejandro López · Desarrollador Fullstack &amp; Analista de Sistemas
         </p>
       </div>
     </Section>

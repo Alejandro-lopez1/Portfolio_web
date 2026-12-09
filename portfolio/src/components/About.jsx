@@ -1,26 +1,33 @@
 import { motion } from 'framer-motion'
 import Window from './ui/Window'
 import Section from './ui/Section'
+import PixelButton from './ui/PixelButton'
 
 const highlights = [
   {
     icon: '💻',
-    title: 'Desarrollador Fullstack',
+    title: 'Desarrollo fullstack',
     description:
-      'Java, React, Django, APIs, bases de datos — de la idea al deploy.',
+      'Aplicaciones web con React, Django/FastAPI y PostgreSQL, desde el modelo de datos hasta el deploy.',
   },
   {
     icon: '📊',
-    title: 'Analista de Datos',
+    title: 'Datos aplicados al negocio',
     description:
-      'Python, SQL, visualización — convierto datos en decisiones.',
+      'SQL, Python y visualización para transformar datos en reportes y decisiones accionables.',
   },
   {
-    icon: '💡',
-    title: 'Emprendedor',
+    icon: '🧩',
+    title: 'Visión de producto y operación',
     description:
-      'Negocios reales: hamburguesería, taller de motos. Sé lo que cuesta hacer que algo funcione.',
+      'Experiencia en negocios reales (atención, inventario, proveedores), útil para entender requisitos y priorizar lo que aporta valor.',
   },
+]
+
+const facts = [
+  { label: 'Disponibilidad', value: '[COMPLETAR: freelance / empleo / ambos]' },
+  { label: 'Modalidad', value: '[COMPLETAR: remoto / presencial / híbrido]' },
+  { label: 'Ubicación', value: '[COMPLETAR: ciudad, país]' },
 ]
 
 export default function About() {
@@ -28,7 +35,7 @@ export default function About() {
     <Section
       id="about"
       title="Sobre mí"
-      subtitle="Mis conocimientos no son solo académicos. He construido negocios desde cero, atendido clientes, y aprendido que el software vale cuando resuelve problemas reales."
+      subtitle="Desarrollador fullstack y analista de sistemas: construyo productos web que resuelven problemas concretos de operación y gestión."
     >
       <div className="grid md:grid-cols-2 gap-8 items-start">
         <motion.div
@@ -40,20 +47,41 @@ export default function About() {
           <Window title="about_me.txt">
             <div className="p-5 space-y-4">
               <p className="text-sm text-retro-text leading-relaxed">
-                Soy estudiante de análisis de sistemas con experiencia como
-                desarrollador fullstack, analista de datos y emprendedor. He
-                trabajado con tecnologías como Java, React, Django, FastAPI
-                y PostgreSQL, y también sé lo que es gestionar un inventario,
-                negociar con proveedores y mantener un negocio a flote.
+                Soy Alejandro López, desarrollador fullstack y estudiante de la
+                Tecnicatura Superior en Programación y Análisis de Sistemas. Mi
+                foco está en crear aplicaciones web claras, mantenibles y útiles
+                para el día a día de un negocio o equipo.
               </p>
               <p className="text-sm text-retro-muted leading-relaxed">
-                Esa combinación —técnica + negocio— me permite entender el
-                panorama completo: desde cómo se escribe una consulta SQL hasta
-                por qué un cliente necesita tal funcionalidad.
+                Trabajo con React/TypeScript en frontend y Django/FastAPI +
+                PostgreSQL en backend. También aplico análisis de datos (Python,
+                SQL) cuando el proyecto necesita métricas o reportes para tomar
+                decisiones.
               </p>
-              <p className="text-sm text-retro-muted leading-relaxed">
-                Actualmente estoy realizando proyectos de manera freelance y buscando oportunidades para aplicar mis habilidades en entornos reales, donde pueda seguir aprendiendo y aportando valor.
-              </p>
+
+              <div className="pt-2 border-t border-retro-border space-y-2">
+                {facts.map((fact) => (
+                  <div key={fact.label} className="flex gap-2 text-xs">
+                    <span className="font-pixel text-[10px] uppercase tracking-wider text-brand-400 shrink-0 pt-0.5">
+                      {fact.label}:
+                    </span>
+                    <span className="text-retro-muted">{fact.value}</span>
+                  </div>
+                ))}
+              </div>
+
+              <div className="pt-3 flex flex-wrap gap-2">
+                <PixelButton
+                  href="[COMPLETAR: URL_CV]"
+                  variant="secondary"
+                  size="sm"
+                >
+                  Descargar CV
+                </PixelButton>
+                <span className="text-[10px] text-retro-muted self-center">
+                  (PDF)
+                </span>
+              </div>
             </div>
           </Window>
         </motion.div>
@@ -81,6 +109,32 @@ export default function About() {
               </div>
             </motion.div>
           ))}
+
+          <motion.div
+            initial={{ opacity: 0, x: 20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.4, delay: 0.35 }}
+            className="p-4 bg-brand-500/[0.06] rounded-mac border border-brand-500/20"
+          >
+            <p className="text-[10px] font-pixel uppercase tracking-wider text-brand-400 mb-2">
+              Pruebas concretas
+            </p>
+            <ul className="space-y-1.5 text-xs text-retro-muted">
+              <li className="flex gap-2">
+                <span className="text-brand-400 shrink-0">•</span>
+                <span>[COMPLETAR: ej. X proyectos web entregados / en producción]</span>
+              </li>
+              <li className="flex gap-2">
+                <span className="text-brand-400 shrink-0">•</span>
+                <span>[COMPLETAR: ej. tipo de problemas resueltos: gestión, turnos, catálogos, reportes]</span>
+              </li>
+              <li className="flex gap-2">
+                <span className="text-brand-400 shrink-0">•</span>
+                <span>[COMPLETAR: ej. resultado medible o aprendizaje clave de un proyecto real]</span>
+              </li>
+            </ul>
+          </motion.div>
         </div>
       </div>
     </Section>
