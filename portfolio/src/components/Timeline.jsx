@@ -12,14 +12,6 @@ const timelineData = [
       'Formación en análisis de sistemas, bases de datos, ingeniería de software y metodologías ágiles.',
   },
   {
-    year: '2022 - Actualidad',
-    type: 'Freelance',
-    title: 'Desarrollador Fullstack',
-    company: 'Proyectos propios y para clientes',
-    description:
-      'Desarrollo de aplicaciones web con React, Django/FastAPI y PostgreSQL, desde el relevamiento hasta el deploy.',
-  },
-  {
     year: '2024 - Actualidad',
     type: 'En paralelo',
     title: 'Análisis de datos',
@@ -34,6 +26,14 @@ const timelineData = [
     company: 'Negocios propios',
     description:
       'Gestión de operaciones comerciales (inventario, proveedores, atención al cliente) en emprendimientos propios.',
+  },
+  {
+    year: '2022 - Actualidad',
+    type: 'Freelance',
+    title: 'Desarrollador Fullstack',
+    company: 'Proyectos propios y para clientes',
+    description:
+      'Desarrollo de aplicaciones web con React, Django/FastAPI y PostgreSQL, desde el relevamiento hasta el deploy.',
   },
 ]
 
