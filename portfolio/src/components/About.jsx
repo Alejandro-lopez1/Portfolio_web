@@ -123,15 +123,15 @@ export default function About() {
             <ul className="space-y-1.5 text-xs text-retro-muted">
               <li className="flex gap-2">
                 <span className="text-brand-400 shrink-0">•</span>
-                <span>[3 proyectos web entregados / en producción]</span>
+                <span>3 proyectos web entregados / en producción</span>
               </li>
               <li className="flex gap-2">
                 <span className="text-brand-400 shrink-0">•</span>
-                <span>[Problemas de gestión de inventario resueltos, optimización de procesos, mejora en la experiencia del usuario.]</span>
+                <span>Problemas de gestión de inventario resueltos, optimización de procesos, mejora en la experiencia del usuario.</span>
               </li>
               <li className="flex gap-2">
                 <span className="text-brand-400 shrink-0">•</span>
-                <span>[Resultado medible: aumento del 10% de clientes gracias a la implementación de un carrito de compras.]</span>
+                <span>Resultado medible: aumento del 10% de clientes gracias a la implementación de un carrito de compras.</span>
               </li>
             </ul>
           </motion.div>

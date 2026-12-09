@@ -116,7 +116,7 @@ export default function Contact({ quoteRequest = { service: '', id: 0 } }) {
                 <span className="text-brand-400">$</span>
                 <span className="text-retro-text flex items-center gap-1.5">
                   <MapPin size={12} className="text-retro-muted" />
-                  [COMPLETAR: ciudad, país] (remoto / presencial)
+                  Posadas, Misiones, Argentina (remoto / presencial)
                 </span>
               </div>
 
@@ -124,7 +124,7 @@ export default function Contact({ quoteRequest = { service: '', id: 0 } }) {
                 <span className="text-brand-400">$</span>
                 <span className="text-retro-text flex items-center gap-1.5">
                   <Clock size={12} className="text-retro-muted" />
-                  Tiempo de respuesta: [12 - 24 hs]
+                  Tiempo de respuesta: 12 - 24 hs
                 </span>
               </div>
 

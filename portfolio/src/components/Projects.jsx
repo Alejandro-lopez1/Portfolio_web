@@ -27,7 +27,7 @@ const projects = [
     problem:
       'Objetivo: digitalizar el catálogo y la gestión de productos/pedidos para vender y administrar sin depender de un local físico.',
     role: 'Desarrollo fullstack (frontend, backend y modelo de datos).',
-    status: 'En desarrollo',
+    status: 'En producción',
     stack: ['Django', 'Django REST Framework', 'React', 'TypeScript', 'PostgreSQL'],
     github: 'https://github.com/Alejandro-lopez1/tienda-pope',
     demo: 'https://tienda-pope.netlify.app',
@@ -41,7 +41,7 @@ const projects = [
     problem:
       'Objetivo: resolver la decisión diaria de qué cocinar aprovechando ingredientes disponibles y preferencias del usuario.',
     role: 'Desarrollo frontend e integración con base de datos.',
-    status: 'En desarrollo',
+    status: 'En producción',
     stack: ['React', 'Vite', 'TypeScript', 'Supabase'],
     github: 'https://github.com/Alejandro-lopez1/que-cocino',
     demo: 'https://que-cocino.pages.app',
@@ -58,7 +58,6 @@ const projects = [
     status: 'En desarrollo',
     stack: ['Java', 'Spring Boot', 'MySQL', 'Maven'],
     github: 'https://github.com/Alejandro-lopez1/Backoffice',
-    demo: null,
     icon: '🎓',
     featured: false,
   },
@@ -199,7 +198,7 @@ export default function Projects() {
                     </PixelButton>
                   ) : (
                     <span className="text-[10px] font-pixel text-retro-muted px-2 py-1.5 border border-dashed border-retro-border rounded-mac">
-                      Demo: [COMPLETAR: URL o captura]
+                      Demo: null,
                     </span>
                   )}
                 </div>
