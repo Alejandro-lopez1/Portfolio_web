@@ -259,7 +259,7 @@ export default function Services({ onRequestQuote }) {
             </h3>
             <p className="flex items-center gap-2 text-xs text-retro-muted mt-2">
               <Clock size={13} aria-hidden="true" />
-              Respuesta estimada: [COMPLETAR: ej. 24–48 hs] · Sin compromiso
+              Respuesta estimada: 12 - 24 hs · Sin compromiso
             </p>
           </div>
 

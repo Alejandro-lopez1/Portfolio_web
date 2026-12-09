@@ -29,10 +29,10 @@ const contacts = [
   {
     icon: MessageCircle,
     label: 'WhatsApp',
-    value: '[COMPLETAR: número o link de WhatsApp]',
-    href: '[COMPLETAR: https://wa.me/549XXXXXXXXXX]',
+    value: '+5493765482171',
+    href: 'https://wa.me/5493765482171',
     external: true,
-    placeholder: true,
+    placeholder: false,
   },
 ]
 
@@ -124,7 +124,7 @@ export default function Contact({ quoteRequest = { service: '', id: 0 } }) {
                 <span className="text-brand-400">$</span>
                 <span className="text-retro-text flex items-center gap-1.5">
                   <Clock size={12} className="text-retro-muted" />
-                  Tiempo de respuesta: [COMPLETAR: ej. 24–48 hs]
+                  Tiempo de respuesta: [12 - 24 hs]
                 </span>
               </div>
 

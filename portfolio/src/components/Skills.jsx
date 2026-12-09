@@ -225,7 +225,7 @@ export default function Skills() {
         className="mt-6 bg-retro-surface/60 rounded-mac border border-retro-border p-5"
       >
         <p className="text-[10px] font-pixel uppercase tracking-[0.18em] text-retro-muted mb-3">
-          También uso / conozco
+          También uso
         </p>
         <div className="flex flex-wrap gap-1.5">
           {alsoKnow.map((skill) => (

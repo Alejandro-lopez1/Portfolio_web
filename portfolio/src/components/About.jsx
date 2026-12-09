@@ -25,9 +25,9 @@ const highlights = [
 ]
 
 const facts = [
-  { label: 'Disponibilidad', value: '[COMPLETAR: freelance / empleo / ambos]' },
-  { label: 'Modalidad', value: '[COMPLETAR: remoto / presencial / híbrido]' },
-  { label: 'Ubicación', value: '[COMPLETAR: ciudad, país]' },
+  { label: 'Disponibilidad', value: 'Full-time' },
+  { label: 'Modalidad', value: 'Remoto - Híbrido' },
+  { label: 'Ubicación', value: 'Posadas, Misiones, Argentina' },
 ]
 
 export default function About() {
@@ -72,7 +72,7 @@ export default function About() {
 
               <div className="pt-3 flex flex-wrap gap-2">
                 <PixelButton
-                  href="[COMPLETAR: URL_CV]"
+                  href="/Alejandro Lopez - Analista tecnico funcional.pdf"
                   variant="secondary"
                   size="sm"
                 >
@@ -123,15 +123,15 @@ export default function About() {
             <ul className="space-y-1.5 text-xs text-retro-muted">
               <li className="flex gap-2">
                 <span className="text-brand-400 shrink-0">•</span>
-                <span>[COMPLETAR: ej. X proyectos web entregados / en producción]</span>
+                <span>[3 proyectos web entregados / en producción]</span>
               </li>
               <li className="flex gap-2">
                 <span className="text-brand-400 shrink-0">•</span>
-                <span>[COMPLETAR: ej. tipo de problemas resueltos: gestión, turnos, catálogos, reportes]</span>
+                <span>[Problemas de gestión de inventario resueltos, optimización de procesos, mejora en la experiencia del usuario.]</span>
               </li>
               <li className="flex gap-2">
                 <span className="text-brand-400 shrink-0">•</span>
-                <span>[COMPLETAR: ej. resultado medible o aprendizaje clave de un proyecto real]</span>
+                <span>[Resultado medible: aumento del 10% de clientes gracias a la implementación de un carrito de compras.]</span>
               </li>
             </ul>
           </motion.div>
