@@ -22,9 +22,9 @@ export default function PixelButton({
   }
 
   const sizes = {
-    sm: 'px-3 py-1.5 text-[10px] rounded-mac',
-    md: 'px-5 py-2.5 text-xs rounded-mac',
-    lg: 'px-7 py-3 text-sm rounded-mac',
+    sm: 'px-4 py-2.5 min-h-[42px] text-[11px] rounded-mac',
+    md: 'px-5 py-3 min-h-[46px] text-[13px] sm:text-xs rounded-mac',
+    lg: 'px-7 py-3.5 min-h-[48px] text-sm rounded-mac',
   }
 
   const classes = `${base} ${variants[variant]} ${sizes[size]} ${className}`

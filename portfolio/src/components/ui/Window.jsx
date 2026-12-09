@@ -31,13 +31,13 @@ export default function Window({
       className={`rounded-mac overflow-hidden ${variantStyles[variant]} ${className}`}
       {...animProps}
     >
-      <div className="flex items-center gap-2 px-4 py-2.5 bg-retro-bg border-b border-retro-border select-none">
-        <div className="flex gap-1.5">
+      <div className="flex items-center gap-2 px-4 py-3 bg-retro-bg border-b border-retro-border select-none">
+        <div className="flex gap-1.5 shrink-0">
           <span className="mac-btn-close" />
           <span className="mac-btn-minimize" />
           <span className="mac-btn-maximize" />
         </div>
-        <span className="ml-2 text-xs font-medium text-retro-muted font-sans truncate">
+        <span className="ml-2 text-[13px] sm:text-xs font-medium text-retro-muted font-sans truncate">
           {title}
         </span>
       </div>

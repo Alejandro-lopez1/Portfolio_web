@@ -9,7 +9,7 @@ export default function Badge({ children, color = 'brand', className = '' }) {
 
   return (
     <span
-      className={`inline-flex items-center px-2.5 py-1 text-[11px] font-pixel font-medium border rounded-mac ${colors[color]} ${className}`}
+      className={`inline-flex items-center px-2.5 py-1 text-[11px] sm:text-[11px] font-pixel font-medium border rounded-mac ${colors[color]} ${className}`}
     >
       {children}
     </span>

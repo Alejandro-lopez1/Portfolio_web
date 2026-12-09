@@ -154,27 +154,27 @@ export default function Services({ onRequestQuote }) {
               )}
 
               <div className="flex items-start justify-between gap-3 mb-4">
-                <div className="w-11 h-11 rounded-mac bg-brand-500/10 border border-brand-500/20 flex items-center justify-center text-brand-400 transition-colors duration-200 group-hover:bg-brand-500 group-hover:text-retro-bg">
-                  <Icon size={20} strokeWidth={1.75} aria-hidden="true" />
+                <div className="w-12 h-12 rounded-mac bg-brand-500/10 border border-brand-500/20 flex items-center justify-center text-brand-400 transition-colors duration-200 group-hover:bg-brand-500 group-hover:text-retro-bg">
+                  <Icon size={22} strokeWidth={1.75} aria-hidden="true" />
                 </div>
                 <Badge color={service.color}>{service.tag}</Badge>
               </div>
 
-              <h3 className="text-base font-bold text-retro-text font-sans mb-2">
+              <h3 className="text-[1.05rem] sm:text-base font-bold text-retro-text font-sans mb-2 leading-snug">
                 {service.title}
               </h3>
-              <p className="text-xs text-retro-muted leading-relaxed">
+              <p className="text-sm sm:text-xs text-retro-muted leading-relaxed">
                 {service.description}
               </p>
 
-              <ul className="mt-4 mb-5 space-y-2 flex-1">
+              <ul className="mt-4 mb-5 space-y-2.5 flex-1">
                 {service.features.map((feature) => (
                   <li
                     key={feature}
-                    className="flex items-start gap-2 text-[11px] text-retro-muted"
+                    className="flex items-start gap-2.5 text-[13px] sm:text-[11px] text-retro-muted leading-relaxed"
                   >
                     <Check
-                      size={12}
+                      size={14}
                       className="text-brand-400 shrink-0 mt-0.5"
                       aria-hidden="true"
                     />
@@ -183,17 +183,17 @@ export default function Services({ onRequestQuote }) {
                 ))}
               </ul>
 
-              <div className="pt-4 border-t border-retro-border flex items-center justify-between gap-2">
-                <span className="text-[10px] font-pixel uppercase tracking-wider text-retro-muted">
+              <div className="pt-4 border-t border-retro-border flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <span className="text-[11px] sm:text-[10px] font-pixel uppercase tracking-wider text-retro-muted">
                   Presupuesto a medida
                 </span>
                 <button
                   type="button"
                   onClick={() => onRequestQuote?.(service.title)}
-                  className="inline-flex items-center gap-1 text-[11px] font-pixel font-medium text-brand-400 hover:text-brand-300 transition-colors"
+                  className="inline-flex items-center justify-center gap-1.5 min-h-[44px] sm:min-h-0 px-3 sm:px-0 py-2 sm:py-0 rounded-mac border border-brand-500/20 sm:border-0 text-[13px] sm:text-[11px] font-pixel font-medium text-brand-400 hover:text-brand-300 hover:bg-brand-500/5 transition-colors"
                 >
                   Cotizar
-                  <ArrowUpRight size={13} aria-hidden="true" />
+                  <ArrowUpRight size={14} aria-hidden="true" />
                 </button>
               </div>
             </motion.article>
@@ -268,7 +268,7 @@ export default function Services({ onRequestQuote }) {
             variant="primary"
             size="md"
             onClick={() => onRequestQuote?.()}
-            className="shrink-0"
+            className="shrink-0 w-full sm:w-auto"
           >
             Solicitar cotización
             <ArrowUpRight size={14} aria-hidden="true" />

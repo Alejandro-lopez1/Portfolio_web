@@ -148,7 +148,7 @@ export default function Contact({ quoteRequest = { service: '', id: 0 } }) {
         <div id="contact-form" className="scroll-mt-24">
           <Window title="contacto.form">
             <div className="p-5 sm:p-6">
-              <p className="text-xs text-retro-muted mb-4 leading-relaxed">
+              <p className="text-sm sm:text-xs text-retro-muted mb-4 leading-relaxed">
                 Preferís escribir directo? Usá el email o WhatsApp. Si querés, dejame un mensaje por acá.
               </p>
               <ContactForm

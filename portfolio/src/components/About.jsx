@@ -45,40 +45,41 @@ export default function About() {
           transition={{ duration: 0.4 }}
         >
           <Window title="about_me.txt">
-            <div className="p-5 space-y-4">
-              <p className="text-sm text-retro-text leading-relaxed">
+            <div className="p-5 sm:p-6 space-y-4">
+              <p className="text-[15px] sm:text-sm text-retro-text leading-relaxed">
                 Soy Alejandro López, desarrollador fullstack y estudiante de la
                 Tecnicatura Superior en Programación y Análisis de Sistemas. Mi
                 foco está en crear aplicaciones web claras, mantenibles y útiles
                 para el día a día de un negocio o equipo.
               </p>
-              <p className="text-sm text-retro-muted leading-relaxed">
+              <p className="text-[15px] sm:text-sm text-retro-muted leading-relaxed">
                 Trabajo con React/TypeScript en frontend y Django/FastAPI +
                 PostgreSQL en backend. También aplico análisis de datos (Python,
                 SQL) cuando el proyecto necesita métricas o reportes para tomar
                 decisiones.
               </p>
 
-              <div className="pt-2 border-t border-retro-border space-y-2">
+              <div className="pt-3 border-t border-retro-border space-y-2.5">
                 {facts.map((fact) => (
-                  <div key={fact.label} className="flex gap-2 text-xs">
-                    <span className="font-pixel text-[10px] uppercase tracking-wider text-brand-400 shrink-0 pt-0.5">
+                  <div key={fact.label} className="flex flex-col sm:flex-row sm:gap-2 gap-0.5 text-sm sm:text-xs">
+                    <span className="font-pixel text-[11px] sm:text-[10px] uppercase tracking-wider text-brand-400 shrink-0">
                       {fact.label}:
                     </span>
-                    <span className="text-retro-muted">{fact.value}</span>
+                    <span className="text-retro-muted leading-relaxed">{fact.value}</span>
                   </div>
                 ))}
               </div>
 
-              <div className="pt-3 flex flex-wrap gap-2">
+              <div className="pt-3 flex flex-wrap items-center gap-3">
                 <PixelButton
                   href="/Alejandro Lopez - Analista tecnico funcional.pdf"
                   variant="secondary"
                   size="sm"
+                  className="w-full sm:w-auto"
                 >
                   Descargar CV
                 </PixelButton>
-                <span className="text-[10px] text-retro-muted self-center">
+                <span className="text-[11px] text-retro-muted">
                   (PDF)
                 </span>
               </div>
@@ -86,7 +87,7 @@ export default function About() {
           </Window>
         </motion.div>
 
-        <div className="space-y-3">
+        <div className="space-y-3 sm:space-y-4">
           {highlights.map((item, i) => (
             <motion.div
               key={item.title}
@@ -94,16 +95,16 @@ export default function About() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: i * 0.1 }}
-              className="flex gap-4 p-4 bg-retro-surface rounded-mac border border-retro-border shadow-apple hover:shadow-apple-lg transition-shadow duration-200"
+              className="flex gap-4 p-4 sm:p-5 bg-retro-surface rounded-mac border border-retro-border shadow-apple hover:shadow-apple-lg transition-shadow duration-200"
             >
-              <div className="shrink-0 w-10 h-10 rounded-mac bg-brand-50/30 flex items-center justify-center text-lg">
+              <div className="shrink-0 w-11 h-11 rounded-mac bg-brand-50/30 flex items-center justify-center text-xl">
                 {item.icon}
               </div>
-              <div>
-                <h3 className="text-sm font-semibold text-retro-text mb-0.5 font-sans">
+              <div className="min-w-0">
+                <h3 className="text-[15px] sm:text-sm font-semibold text-retro-text mb-1 font-sans">
                   {item.title}
                 </h3>
-                <p className="text-xs text-retro-muted leading-relaxed">
+                <p className="text-sm sm:text-xs text-retro-muted leading-relaxed">
                   {item.description}
                 </p>
               </div>
@@ -115,23 +116,23 @@ export default function About() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.4, delay: 0.35 }}
-            className="p-4 bg-brand-500/[0.06] rounded-mac border border-brand-500/20"
+            className="p-4 sm:p-5 bg-brand-500/[0.06] rounded-mac border border-brand-500/20"
           >
-            <p className="text-[10px] font-pixel uppercase tracking-wider text-brand-400 mb-2">
+            <p className="text-[11px] font-pixel uppercase tracking-wider text-brand-400 mb-3">
               Pruebas concretas
             </p>
-            <ul className="space-y-1.5 text-xs text-retro-muted">
+            <ul className="space-y-2 text-sm sm:text-xs text-retro-muted">
               <li className="flex gap-2">
-                <span className="text-brand-400 shrink-0">•</span>
-                <span>3 proyectos web entregados / en producción</span>
+                <span className="text-brand-400 shrink-0 mt-0.5">•</span>
+                <span className="leading-relaxed">3 proyectos web entregados / en producción</span>
               </li>
               <li className="flex gap-2">
-                <span className="text-brand-400 shrink-0">•</span>
-                <span>Problemas de gestión de inventario resueltos, optimización de procesos, mejora en la experiencia del usuario.</span>
+                <span className="text-brand-400 shrink-0 mt-0.5">•</span>
+                <span className="leading-relaxed">Problemas de gestión de inventario resueltos, optimización de procesos, mejora en la experiencia del usuario.</span>
               </li>
               <li className="flex gap-2">
-                <span className="text-brand-400 shrink-0">•</span>
-                <span>Resultado medible: aumento del 10% de clientes gracias a la implementación de un carrito de compras.</span>
+                <span className="text-brand-400 shrink-0 mt-0.5">•</span>
+                <span className="leading-relaxed">Resultado medible: aumento del 10% de clientes gracias a la implementación de un carrito de compras.</span>
               </li>
             </ul>
           </motion.div>

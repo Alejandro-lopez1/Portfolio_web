@@ -23,9 +23,9 @@ function App() {
   }
 
   return (
-    <div className="min-h-screen bg-retro-bg">
+    <div className="min-h-screen bg-retro-bg overflow-x-hidden">
       <Navbar />
-      <main>
+      <main className="overflow-x-hidden">
         <Hero />
         <About />
         <Services onRequestQuote={requestQuote} />

@@ -24,10 +24,10 @@ const initialForm = (service) => ({
 })
 
 const inputClass =
-  'w-full rounded-mac border border-retro-border bg-retro-bg px-3 py-2.5 text-sm text-retro-text placeholder:text-retro-muted/60 focus:border-brand-500 focus:outline-none focus:ring-1 focus:ring-brand-500 transition-colors'
+  'w-full rounded-mac border border-retro-border bg-retro-bg px-3.5 py-3 text-[15px] sm:text-sm text-retro-text placeholder:text-retro-muted/60 focus:border-brand-500 focus:outline-none focus:ring-1 focus:ring-brand-500 transition-colors min-h-[48px]'
 
 const labelClass =
-  'block text-[10px] font-pixel font-medium uppercase tracking-wider text-retro-muted mb-1.5'
+  'block text-[11px] sm:text-[10px] font-pixel font-medium uppercase tracking-wider text-retro-muted mb-2'
 
 export default function ContactForm({
   defaultService = '',
@@ -239,7 +239,7 @@ export default function ContactForm({
         )}
       </PixelButton>
 
-      <p className="text-[10px] text-retro-muted text-center leading-relaxed">
+      <p className="text-[11px] sm:text-[10px] text-retro-muted text-center leading-relaxed">
         El mensaje se envía sin salir de esta página.
       </p>
     </form>

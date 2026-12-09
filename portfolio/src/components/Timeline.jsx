@@ -80,29 +80,29 @@ export default function TimelineSection() {
                 <div className="absolute left-4 sm:left-1/2 w-3 h-3 bg-brand-500 border-2 border-retro-surface rounded-full -translate-x-1.5 z-10 shadow-apple mt-1.5" />
 
                 <div className="pl-10 sm:pl-0 sm:w-1/2">
-                  <div className="bg-retro-bg rounded-mac border border-retro-border p-4 hover:shadow-apple transition-shadow duration-200">
-                    <div className="flex flex-wrap items-center gap-2 mb-1">
-                      <span className="text-[10px] font-pixel font-medium text-brand-400">
+                  <div className="bg-retro-bg rounded-mac border border-retro-border p-4 sm:p-5 hover:shadow-apple transition-shadow duration-200">
+                    <div className="flex flex-wrap items-center gap-2 mb-2">
+                      <span className="text-[11px] sm:text-[10px] font-pixel font-medium text-brand-400">
                         {item.year}
                       </span>
                       <span
-                        className={`px-2 py-0.5 text-[9px] font-pixel font-medium border rounded-mac ${typeStyles[item.type] || 'border-retro-border text-retro-muted'}`}
+                        className={`px-2 py-1 text-[10px] sm:text-[9px] font-pixel font-medium border rounded-mac ${typeStyles[item.type] || 'border-retro-border text-retro-muted'}`}
                       >
                         {item.type}
                       </span>
                     </div>
-                    <h3 className="text-sm font-semibold text-retro-text mb-0.5 font-sans">
+                    <h3 className="text-[15px] sm:text-sm font-semibold text-retro-text mb-1 font-sans leading-snug">
                       {item.title}
                     </h3>
                     {item.company && (
-                      <p className="text-xs text-brand-400 font-medium mb-1.5 font-sans">
+                      <p className="text-sm sm:text-xs text-brand-400 font-medium mb-2 font-sans">
                         {item.company}
                       </p>
                     )}
-                    <p className="text-xs text-retro-muted leading-relaxed font-sans">
+                    <p className="text-sm sm:text-xs text-retro-muted leading-relaxed font-sans">
                       {item.description}
                     </p>
-                    <p className="text-[11px] text-retro-muted/90 leading-relaxed font-sans mt-2 border-t border-retro-border/60 pt-2">
+                    <p className="text-[13px] sm:text-[11px] text-retro-muted/90 leading-relaxed font-sans mt-3 border-t border-retro-border/60 pt-3">
                       {item.evidence}
                     </p>
                   </div>
