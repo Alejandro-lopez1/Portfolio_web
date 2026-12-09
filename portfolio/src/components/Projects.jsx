@@ -8,19 +8,6 @@ import Window from './ui/Window'
 // Si preferís destacar otro proyecto, cambiá `featured: true` al proyecto elegido.
 const projects = [
   {
-    title: 'Navaja',
-    description:
-      'Sistema mobile-first para administrar agenda, caja y comisiones de una barbería. Permite gestionar turnos, registrar descuentos y medios de pago, y consultar reportes (no procesa pagos).',
-    problem:
-      'Objetivo: centralizar la operación diaria de la barbería (turnos y caja) en una sola herramienta simple de usar.',
-    role: 'Desarrollo fullstack, diseño de UI y deploy.',
-    status: 'En producción',
-    stack: ['Next.js 15', 'React 19', 'TypeScript', 'Tailwind CSS', 'Google Sheets API'],
-    github: 'https://github.com/Alejandro-lopez1/navaja-barberia',
-    icon: '💈',
-    featured: false,
-  },
-  {
     title: 'Popé: Tienda de productos de limpieza',
     description:
       'E-commerce MVP para un comercio independiente de productos de limpieza sin local físico, con catálogo público y panel administrativo mobile-first.',
@@ -47,6 +34,33 @@ const projects = [
     demo: 'https://que-cocino.pages.app',
     icon: '🍳',
     featured: true,
+  },
+  {
+    title: 'πKtogramas',
+    description:
+      'Catálogo online de recursos educativos y pedagógicos para niños con TEA, padres, docentes y terapeutas. Permite filtrar por tipo de recurso, edad y habilidades a desarrollar.',
+    problem:
+      'Objetivo: centralizar y facilitar el acceso a recursos educativos para niños con TEA, optimizando la búsqueda según necesidades específicas.',
+    role: 'Desarrollo fullstack, diseño de UI y deploy.',
+    status: 'En producción',
+    stack: ['Next.js 15', 'React 19', 'TypeScript', 'Tailwind CSS', 'Supabase'],
+    github: 'https://github.com/Alejandro-lopez1/-ktogramas',
+    icon: '🧩',
+    demo: 'https://piktogramas.netlify.app',
+    featured: true,
+  },
+  {
+    title: 'Navaja',
+    description:
+      'Sistema mobile-first para administrar agenda, caja y comisiones de una barbería. Permite gestionar turnos, registrar descuentos y medios de pago, y consultar reportes (no procesa pagos).',
+    problem:
+      'Objetivo: centralizar la operación diaria de la barbería (turnos y caja) en una sola herramienta simple de usar.',
+    role: 'Desarrollo fullstack, diseño de UI y deploy.',
+    status: 'En producción',
+    stack: ['Next.js 15', 'React 19', 'TypeScript', 'Tailwind CSS', 'Google Sheets API'],
+    github: 'https://github.com/Alejandro-lopez1/navaja-barberia',
+    icon: '💈',
+    featured: false,
   },
   {
     title: 'Backoffice Académico',
