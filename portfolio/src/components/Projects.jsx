@@ -197,8 +197,8 @@ export default function Projects() {
                       Ver demo
                     </PixelButton>
                   ) : (
-                    <span className="text-[10px] font-pixel text-retro-muted px-2 py-1.5 border border-dashed border-retro-border rounded-mac">
-                      Demo: null,
+                    <span className="px-2 py-1 text-[10px] font-pixel font-medium bg-retro-surface/50 text-retro-muted border border-retro-border rounded-mac">
+                      Demo no disponible
                     </span>
                   )}
                 </div>
