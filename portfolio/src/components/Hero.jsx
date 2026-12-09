@@ -21,7 +21,7 @@ export default function Hero() {
         transition={{ duration: 0.5, ease: 'easeOut' }}
         className="relative z-10 w-full max-w-3xl mx-auto"
       >
-        <Window title="Analista - Programador OS v1.0" className="overflow-visible">
+        <Window title="Analista de Sistemas - Técnico Programador OS v1.0" className="overflow-visible">
           <div className="p-6 sm:p-10">
             <div className="flex flex-col sm:flex-row items-center gap-8">
               <motion.div
@@ -32,7 +32,7 @@ export default function Hero() {
               >
                 <div className="w-28 h-32 sm:w-36 sm:h-44 rounded-mac border-2 border-brand-200 overflow-hidden shadow-apple-lg bg-retro-bg">
                   <img
-                    src="/perfil.jpg"
+                    src="/foto-perfil.jpg"
                     alt="Foto de perfil de Alejandro Lopez"
                     className="w-full h-full object-cover object-top"
                     loading="eager"
@@ -56,7 +56,7 @@ export default function Hero() {
                   transition={{ duration: 0.4, delay: 0.4 }}
                   className="text-brand-400 font-pixel font-medium text-sm sm:text-base mb-4"
                 >
-                  Analista - Programador
+                  Analista de Sistemas- Técnico Programador
                 </motion.p>
 
                 <motion.div

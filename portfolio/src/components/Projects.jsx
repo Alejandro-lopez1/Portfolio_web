@@ -8,7 +8,7 @@ const projects = [
   {
     title: 'MotoFix',
     description:
-      'PWA de gestión integral para talleres mecánicos. Incluye control de inventario, órdenes de reparación, historial de clientes y notificaciones. Arquitectura modular con frontend en React/Vite y backend en Django REST Framework con PostgreSQL.',
+      'PWA de gestión integral para talleres mecánicos. Incluye control de inventario, órdenes de reparación, historial de clientes y notificaciones. Arquitectura modular con frontend en React/Vite y backend en Django REST Framework con PostgreSQL. EN MANTENIMIENTO.',
     stack: ['React', 'Vite', 'PWA', 'Django REST', 'PostgreSQL', 'Docker', 'Nginx'],
     github: 'https://github.com/Alejandro-lopez1/MotoFix',
     demo: 'https://motofix-frontend.onrender.com',
@@ -43,6 +43,16 @@ const projects = [
     github: 'https://github.com/Alejandro-lopez1/tienda-pope',
     demo: null,
     icon: '🏡',
+    featured: true,
+  },
+  {
+    title: '¿Qué Cocino?',
+    description:
+      'Aplicación web que sugiere recetas de cocina según los ingredientes disponibles en casa. Permite filtrar por tipo de comida, dificultad y tiempo de preparación. Implementa un algoritmo de recomendación basado en preferencias del usuario.',
+    stack: ['React', 'Vite', 'TypeScript', 'Supabase'],
+    github: 'https://github.com/Alejandro-lopez1/que-cocino',
+    demo: null,
+    icon: '🍳',
     featured: true,
   },
 ]
