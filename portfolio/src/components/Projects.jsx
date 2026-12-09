@@ -18,7 +18,7 @@ const projects = [
     stack: ['Next.js 15', 'React 19', 'TypeScript', 'Tailwind CSS', 'Google Sheets API'],
     github: 'https://github.com/Alejandro-lopez1/navaja-barberia',
     icon: '💈',
-    featured: true,
+    featured: false,
   },
   {
     title: 'Popé: Tienda de productos de limpieza',
@@ -32,7 +32,7 @@ const projects = [
     github: 'https://github.com/Alejandro-lopez1/tienda-pope',
     demo: 'https://tienda-pope.netlify.app',
     icon: '🏡',
-    featured: false,
+    featured: true,
   },
   {
     title: '¿Qué Cocino?',
@@ -46,7 +46,7 @@ const projects = [
     github: 'https://github.com/Alejandro-lopez1/que-cocino',
     demo: 'https://que-cocino.pages.app',
     icon: '🍳',
-    featured: false,
+    featured: true,
   },
   {
     title: 'Backoffice Académico',
