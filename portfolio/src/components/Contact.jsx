@@ -44,7 +44,7 @@ export default function Contact() {
       subtitle="Si tenés una vacante o una oportunidad que encaje con mi perfil, escribime y conversemos."
     >
       <div className="max-w-5xl mx-auto grid lg:grid-cols-2 gap-6 items-start">
-        <Window title="contact_info.sh" variant="terminal">
+        <Window title="contact_info.sh" variant="terminal" className="min-w-0">
           <div className="p-5 sm:p-6">
             <div className="flex items-center gap-2 mb-4 pb-3 border-b border-retro-border">
               <span className="mac-btn-close" />
@@ -79,7 +79,7 @@ export default function Contact() {
                         <p className="text-[11px] text-retro-muted font-pixel">
                           {item.label}
                         </p>
-                        <p className={`text-xs group-hover:text-brand-300 transition-colors truncate ${item.placeholder ? 'text-retro-muted italic' : 'text-retro-text'}`}>
+                        <p className={`text-xs group-hover:text-brand-300 transition-colors break-all sm:break-words ${item.placeholder ? 'text-retro-muted italic' : 'text-retro-text'}`}>
                           {item.value}
                         </p>
                       </div>
@@ -112,29 +112,29 @@ export default function Contact() {
                 })}
               </motion.div>
 
-              <div className="flex items-center gap-2 pt-2">
-                <span className="text-brand-400">$</span>
-                <span className="text-retro-text flex items-center gap-1.5">
-                  <MapPin size={12} className="text-retro-muted" />
-                  Posadas, Misiones, Argentina (remoto / presencial)
+              <div className="flex items-start gap-2 pt-2 min-w-0">
+                <span className="text-brand-400 shrink-0">$</span>
+                <span className="text-retro-text flex items-start gap-1.5 min-w-0">
+                  <MapPin size={12} className="text-retro-muted shrink-0 mt-0.5" />
+                  <span className="min-w-0 break-words">Posadas, Misiones, Argentina (remoto / presencial)</span>
                 </span>
               </div>
 
-              <div className="flex items-center gap-2">
-                <span className="text-brand-400">$</span>
-                <span className="text-retro-text flex items-center gap-1.5">
-                  <Clock size={12} className="text-retro-muted" />
-                  Tiempo de respuesta: 12 - 24 hs
+              <div className="flex items-start gap-2 min-w-0">
+                <span className="text-brand-400 shrink-0">$</span>
+                <span className="text-retro-text flex items-start gap-1.5 min-w-0">
+                  <Clock size={12} className="text-retro-muted shrink-0 mt-0.5" />
+                  <span className="min-w-0 break-words">Tiempo de respuesta: 12 - 24 hs</span>
                 </span>
               </div>
 
-              <div className="flex items-center gap-2">
-                <span className="text-brand-400">$</span>
-                <span className="text-retro-text">echo &quot;Listo para conversar&quot;</span>
+              <div className="flex items-start gap-2 min-w-0">
+                <span className="text-brand-400 shrink-0">$</span>
+                <span className="text-retro-text min-w-0 break-words">echo &quot;Listo para conversar&quot;</span>
               </div>
-              <div className="flex items-center gap-2">
-                <span className="text-brand-400">→</span>
-                <span className="text-brand-300">Listo para conversar</span>
+              <div className="flex items-start gap-2 min-w-0">
+                <span className="text-brand-400 shrink-0">→</span>
+                <span className="text-brand-300 min-w-0 break-words">Listo para conversar</span>
               </div>
 
               <div className="flex items-center gap-2 pt-1">
@@ -145,8 +145,8 @@ export default function Contact() {
           </div>
         </Window>
 
-        <div id="contact-form" className="scroll-mt-24">
-          <Window title="contacto.form">
+        <div id="contact-form" className="scroll-mt-24 min-w-0">
+          <Window title="contacto.form" className="min-w-0">
             <div className="p-5 sm:p-6">
               <p className="text-sm sm:text-xs text-retro-muted mb-4 leading-relaxed">
                 ¿Preferís escribir directo? Usá el email o WhatsApp. Si querés, dejame un mensaje por acá.

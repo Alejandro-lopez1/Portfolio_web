@@ -113,10 +113,10 @@ export default function Projects() {
           <motion.article
             key={project.title}
             variants={cardVariants}
-            className={`relative ${project.featured ? 'md:col-span-2' : ''}`}
+            className={`relative min-w-0 ${project.featured ? 'md:col-span-2' : ''}`}
           >
-            <Window title={`${project.title}.app`}>
-              <div className="p-5 sm:p-6">
+            <Window title={`${project.title}.app`} className="min-w-0">
+              <div className="p-5 sm:p-6 min-w-0">
                 {project.featured && (
                   <div className="mb-4">
                     <span className="inline-flex px-2.5 py-1 text-[10px] font-pixel font-bold bg-brand-500 text-retro-bg rounded-mac">
@@ -125,41 +125,41 @@ export default function Projects() {
                   </div>
                 )}
 
-                <div className="flex items-start gap-3 sm:gap-4 mb-4">
-                  <div className="shrink-0 w-12 h-12 sm:w-12 sm:h-12 rounded-mac bg-brand-50/30 border border-brand-200/30 flex items-center justify-center text-2xl">
+                <div className="flex items-start gap-3 sm:gap-4 mb-4 min-w-0">
+                  <div className="shrink-0 w-11 h-11 sm:w-12 sm:h-12 rounded-mac bg-brand-50/30 border border-brand-200/30 flex items-center justify-center text-xl sm:text-2xl">
                     {project.icon}
                   </div>
                   <div className="flex-1 min-w-0">
-                    <div className="flex flex-wrap items-center gap-2 mb-1.5">
-                      <h3 className="text-xl sm:text-lg font-bold text-retro-text font-pixel leading-tight">
+                    <div className="flex flex-wrap items-center gap-2 mb-1.5 min-w-0">
+                      <h3 className="min-w-0 text-lg sm:text-lg font-bold text-retro-text font-pixel leading-tight break-words">
                         {project.title}
                       </h3>
                       <span
-                        className={`px-2.5 py-1 text-[10px] font-pixel font-medium border rounded-mac ${statusStyles[project.status] || 'bg-white/5 text-retro-muted border-retro-border'}`}
+                        className={`shrink-0 px-2.5 py-1 text-[10px] font-pixel font-medium border rounded-mac ${statusStyles[project.status] || 'bg-white/5 text-retro-muted border-retro-border'}`}
                       >
                         {project.status}
                       </span>
                     </div>
-                    <p className="text-sm sm:text-[13px] text-retro-muted leading-relaxed">
+                    <p className="text-sm sm:text-[13px] text-retro-muted leading-relaxed break-words">
                       {project.description}
                     </p>
                   </div>
                 </div>
 
                 <dl className="space-y-3 mb-5 text-sm sm:text-xs">
-                  <div className="flex flex-col sm:flex-row sm:gap-2 gap-1">
+                  <div className="flex flex-col sm:flex-row sm:gap-2 gap-1 min-w-0">
                     <dt className="shrink-0 font-pixel text-[11px] sm:text-[10px] uppercase tracking-wider text-brand-400">
                       Problema
                     </dt>
-                    <dd className="text-retro-muted leading-relaxed">
+                    <dd className="min-w-0 text-retro-muted leading-relaxed break-words">
                       {project.problem}
                     </dd>
                   </div>
-                  <div className="flex flex-col sm:flex-row sm:gap-2 gap-1">
+                  <div className="flex flex-col sm:flex-row sm:gap-2 gap-1 min-w-0">
                     <dt className="shrink-0 font-pixel text-[11px] sm:text-[10px] uppercase tracking-wider text-brand-400">
                       Mi rol
                     </dt>
-                    <dd className="text-retro-muted leading-relaxed">
+                    <dd className="min-w-0 text-retro-muted leading-relaxed break-words">
                       {project.role}
                     </dd>
                   </div>

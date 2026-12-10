@@ -19,9 +19,9 @@ export default function Hero() {
         initial={{ opacity: 0, y: 24 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5, ease: 'easeOut' }}
-        className="relative z-10 w-full max-w-4xl mx-auto"
+        className="relative z-10 w-full max-w-4xl mx-auto min-w-0"
       >
-        <Window title="Desarrollador Fullstack & Analista de Sistemas" className="overflow-visible">
+        <Window title="Perfil profesional" className="overflow-visible">
           <div className="p-5 sm:p-8 lg:p-10">
             <div className="flex flex-col md:flex-row items-center md:items-start gap-6 sm:gap-8">
               <motion.div

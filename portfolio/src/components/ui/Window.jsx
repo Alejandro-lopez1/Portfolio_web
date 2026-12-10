@@ -37,7 +37,7 @@ export default function Window({
           <span className="mac-btn-minimize" />
           <span className="mac-btn-maximize" />
         </div>
-        <span className="ml-2 text-[13px] sm:text-xs font-medium text-retro-muted font-sans truncate">
+        <span className="ml-2 min-w-0 flex-1 text-[13px] sm:text-xs font-medium text-retro-muted font-sans truncate">
           {title}
         </span>
       </div>
