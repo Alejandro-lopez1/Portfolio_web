@@ -1,14 +1,10 @@
 import { motion } from 'framer-motion'
 import {
-  ArrowUpRight,
   BarChart3,
   Check,
-  Clock,
   Code2,
-  Globe,
   LayoutDashboard,
   Lightbulb,
-  Sparkles,
   Workflow,
 } from 'lucide-react'
 import Section from './ui/Section'
@@ -16,140 +12,112 @@ import Badge from './ui/Badge'
 import PixelButton from './ui/PixelButton'
 import Window from './ui/Window'
 
-const services = [
+const areas = [
   {
-    icon: Globe,
-    title: 'Sitios web y landing pages',
-    tag: 'Web',
+    icon: Code2,
+    title: 'Desarrollo fullstack',
+    tag: 'Desarrollo',
     color: 'brand',
     description:
-      'Sitios rápidos, responsive y pensados para convertir visitas en consultas reales.',
+      'Construyo aplicaciones web end-to-end, desde la interfaz hasta la API y la base de datos.',
     features: [
-      'Diseño responsive',
-      'SEO técnico',
-      'Formularios y WhatsApp',
-      'Deploy incluido',
+      'Frontend con React y TypeScript',
+      'APIs con Django / FastAPI',
+      'Modelado y consultas en PostgreSQL',
+      'Deploy y mantenimiento de aplicaciones',
     ],
   },
   {
     icon: LayoutDashboard,
-    title: 'Sistemas de gestión a medida',
-    tag: 'Software',
+    title: 'Análisis funcional y de sistemas',
+    tag: 'Análisis',
     color: 'mint',
     description:
-      'PWA y paneles administrativos para controlar inventario, clientes, ventas y procesos internos.',
+      'Traduzco necesidades del negocio en requerimientos claros y soluciones técnicas viables.',
     features: [
-      'Inventario y ventas',
-      'Roles y permisos',
-      'Reportes operativos',
-      'Acceso desde cualquier dispositivo',
+      'Relevamiento de procesos y requisitos',
+      'Documentación funcional',
+      'Priorización de alcance',
+      'Puente entre negocio y desarrollo',
     ],
-    popular: true,
+    highlight: true,
   },
   {
     icon: BarChart3,
-    title: 'Dashboards y análisis de datos',
-    tag: 'Data',
+    title: 'Datos y reportes',
+    tag: 'Datos',
     color: 'deep',
     description:
-      'Convierto tus datos en tableros claros para decidir con información y no con intuición.',
+      'Uso datos para dar visibilidad a la operación y apoyar decisiones con información confiable.',
     features: [
-      'KPIs en tiempo real',
-      'Limpieza de datos',
-      'Reportes automáticos',
+      'Consultas SQL y limpieza de datos',
+      'Reportes y métricas operativas',
       'Visualizaciones claras',
+      'Automatización de reportes',
     ],
   },
   {
     icon: Workflow,
-    title: 'Automatización de procesos',
-    tag: 'Automatización',
+    title: 'Mejora de procesos',
+    tag: 'Procesos',
     color: 'outline',
     description:
-      'Elimino tareas repetitivas conectando planillas, APIs y las herramientas que ya usas.',
+      'Identifico tareas repetitivas y propongo soluciones simples que ahorran tiempo al equipo.',
     features: [
-      'Integración de APIs',
-      'Scripts a medida',
-      'Alertas automáticas',
-      'Ahorro de horas de trabajo',
-    ],
-  },
-  {
-    icon: Code2,
-    title: 'APIs y backends',
-    tag: 'Backend',
-    color: 'brand',
-    description:
-      'Construyo la base técnica de tu producto: APIs seguras, bases de datos y lógica de negocio.',
-    features: [
-      'Django / FastAPI',
-      'PostgreSQL / MySQL',
-      'Autenticación',
-      'Documentación técnica',
-    ],
-  },
-  {
-    icon: Lightbulb,
-    title: 'Consultoría y análisis funcional',
-    tag: 'Consultoría',
-    color: 'mint',
-    description:
-      'Revisamos tu idea o proceso y definimos el alcance técnico antes de escribir una línea de código.',
-    features: [
-      'Relevamiento de procesos',
-      'Documentación funcional',
-      'Priorización de alcance',
-      'Acompañamiento',
+      'Integración entre herramientas y APIs',
+      'Automatización de tareas manuales',
+      'Documentación de flujos',
+      'Enfoque en eficiencia operativa',
     ],
   },
 ]
 
-const steps = [
+const workStyle = [
   {
     number: '01',
-    title: 'Descubrimiento',
-    description: 'Entiendo tu negocio, el problema y el objetivo real.',
+    title: 'Entender el contexto',
+    description: 'Analizo el problema, los usuarios y el objetivo antes de proponer una solución.',
   },
   {
     number: '02',
-    title: 'Propuesta',
-    description: 'Defino alcance, tiempos y un presupuesto claro.',
+    title: 'Definir con claridad',
+    description: 'Aterrizo requisitos, alcance y criterios para que el equipo tenga una dirección común.',
   },
   {
     number: '03',
-    title: 'Desarrollo',
-    description: 'Construyo con entregas parciales y feedback continuo.',
+    title: 'Construir y validar',
+    description: 'Desarrollo en iteraciones, con feedback temprano y foco en calidad.',
   },
   {
     number: '04',
-    title: 'Entrega',
-    description: 'Deploy, capacitación y soporte post-lanzamiento.',
+    title: 'Documentar y mejorar',
+    description: 'Dejo la solución mantenible, documentada y lista para evolucionar.',
   },
 ]
 
-export default function Services({ onRequestQuote }) {
+export default function Services() {
   return (
     <Section
-      id="services"
-      title="Servicios"
-      subtitle="Productos digitales para que tu negocio venda más, ahorre tiempo y tome mejores decisiones."
+      id="aportes"
+      title="Cómo puedo aportar"
+      subtitle="Combino análisis de sistemas y desarrollo fullstack para ayudar a los equipos a construir soluciones claras, útiles y mantenibles."
     >
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-        {services.map((service, i) => {
-          const Icon = service.icon
+      <div className="grid sm:grid-cols-2 gap-5">
+        {areas.map((area, i) => {
+          const Icon = area.icon
 
           return (
             <motion.article
-              key={service.title}
+              key={area.title}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-40px' }}
               transition={{ duration: 0.35, delay: i * 0.06 }}
               className="group relative flex flex-col rounded-mac border border-retro-border bg-retro-surface p-5 shadow-apple transition-all duration-200 hover:-translate-y-1 hover:border-brand-500/50 hover:shadow-glow"
             >
-              {service.popular && (
+              {area.highlight && (
                 <span className="absolute top-0 right-4 -translate-y-1/2 px-2.5 py-1 text-[9px] font-pixel font-bold uppercase tracking-wider bg-brand-500 text-retro-bg rounded-mac">
-                  Más pedido
+                  Perfil híbrido
                 </span>
               )}
 
@@ -157,18 +125,18 @@ export default function Services({ onRequestQuote }) {
                 <div className="w-12 h-12 rounded-mac bg-brand-500/10 border border-brand-500/20 flex items-center justify-center text-brand-400 transition-colors duration-200 group-hover:bg-brand-500 group-hover:text-retro-bg">
                   <Icon size={22} strokeWidth={1.75} aria-hidden="true" />
                 </div>
-                <Badge color={service.color}>{service.tag}</Badge>
+                <Badge color={area.color}>{area.tag}</Badge>
               </div>
 
               <h3 className="text-[1.05rem] sm:text-base font-bold text-retro-text font-sans mb-2 leading-snug">
-                {service.title}
+                {area.title}
               </h3>
               <p className="text-sm sm:text-xs text-retro-muted leading-relaxed">
-                {service.description}
+                {area.description}
               </p>
 
-              <ul className="mt-4 mb-5 space-y-2.5 flex-1">
-                {service.features.map((feature) => (
+              <ul className="mt-4 space-y-2.5 flex-1">
+                {area.features.map((feature) => (
                   <li
                     key={feature}
                     className="flex items-start gap-2.5 text-[13px] sm:text-[11px] text-retro-muted leading-relaxed"
@@ -182,37 +150,23 @@ export default function Services({ onRequestQuote }) {
                   </li>
                 ))}
               </ul>
-
-              <div className="pt-4 border-t border-retro-border flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <span className="text-[11px] sm:text-[10px] font-pixel uppercase tracking-wider text-retro-muted">
-                  Presupuesto a medida
-                </span>
-                <button
-                  type="button"
-                  onClick={() => onRequestQuote?.(service.title)}
-                  className="inline-flex items-center justify-center gap-1.5 min-h-[44px] sm:min-h-0 px-3 sm:px-0 py-2 sm:py-0 rounded-mac border border-brand-500/20 sm:border-0 text-[13px] sm:text-[11px] font-pixel font-medium text-brand-400 hover:text-brand-300 hover:bg-brand-500/5 transition-colors"
-                >
-                  Cotizar
-                  <ArrowUpRight size={14} aria-hidden="true" />
-                </button>
-              </div>
             </motion.article>
           )
         })}
       </div>
 
       <div className="mt-16">
-        <Window title="proceso_de_trabajo.sh">
+        <Window title="forma_de_trabajo.md">
           <div className="p-5 sm:p-8">
             <div className="flex items-center gap-2 mb-6 text-brand-400">
-              <Sparkles size={14} aria-hidden="true" />
+              <Lightbulb size={14} aria-hidden="true" />
               <span className="font-pixel text-[11px] uppercase tracking-[0.2em]">
                 Cómo trabajo
               </span>
             </div>
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              {steps.map((step, i) => (
+              {workStyle.map((step, i) => (
                 <motion.div
                   key={step.number}
                   initial={{ opacity: 0, y: 16 }}
@@ -252,27 +206,20 @@ export default function Services({ onRequestQuote }) {
         <div className="relative flex flex-col sm:flex-row sm:items-center justify-between gap-5">
           <div>
             <p className="font-pixel text-[10px] uppercase tracking-[0.2em] text-brand-400 mb-2">
-              Proyecto en mente
+              Oportunidades laborales
             </p>
             <h3 className="text-xl sm:text-2xl font-bold text-retro-text font-pixel">
-              Contame qué necesitas y armamos una propuesta.
+              ¿Buscás un perfil que combine análisis y desarrollo?
             </h3>
-            <p className="flex items-center gap-2 text-xs text-retro-muted mt-2">
-              <Clock size={13} aria-hidden="true" />
-              Respuesta estimada: 12 - 24 hs · Sin compromiso
+            <p className="text-xs text-retro-muted mt-2 leading-relaxed">
+              Estoy abierto a roles como analista de sistemas, desarrollador fullstack o posiciones híbridas.
             </p>
           </div>
-
-          <PixelButton
-            type="button"
-            variant="primary"
-            size="md"
-            onClick={() => onRequestQuote?.()}
-            className="shrink-0 w-full sm:w-auto"
-          >
-            Solicitar cotización
-            <ArrowUpRight size={14} aria-hidden="true" />
-          </PixelButton>
+          <div className="shrink-0 w-full sm:w-auto">
+            <PixelButton href="#contact" variant="primary" size="md" className="w-full sm:w-auto">
+              Hablemos
+            </PixelButton>
+          </div>
         </div>
       </motion.div>
     </Section>

@@ -100,7 +100,7 @@ export default function Projects() {
     <Section
       id="projects"
       title="Proyectos"
-      subtitle="Casos reales: problema, solución y mi rol. Sin demos rotas."
+      subtitle="Casos reales que muestran cómo analizo problemas, defino soluciones y las implemento de punta a punta."
     >
       <motion.div
         variants={containerVariants}

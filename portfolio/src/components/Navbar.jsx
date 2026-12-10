@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 const links = [
   { href: '#hero', label: 'Inicio' },
   { href: '#about', label: 'Sobre mí' },
-  { href: '#services', label: 'Servicios' },
+  { href: '#aportes', label: 'Aportes' },
   { href: '#skills', label: 'Skills' },
   { href: '#projects', label: 'Proyectos' },
   { href: '#timeline', label: 'Trayectoria' },

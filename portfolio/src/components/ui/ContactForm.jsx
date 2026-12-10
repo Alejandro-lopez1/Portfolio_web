@@ -1,25 +1,21 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { CheckCircle2, Loader2, Send } from 'lucide-react'
 import PixelButton from './PixelButton'
 
 const FORM_ENDPOINT =
   'https://formsubmit.co/ajax/alejandro.lopez14591@gmail.com'
 
-const serviceOptions = [
+const reasonOptions = [
+  'Oportunidad laboral',
   'Consulta general',
-  'Sitios web y landing pages',
-  'Sistemas de gestión a medida',
-  'Dashboards y análisis de datos',
-  'Automatización de procesos',
-  'APIs y backends',
-  'Consultoría y análisis funcional',
+  'Colaboración',
   'Otro',
 ]
 
-const initialForm = (service) => ({
+const initialForm = () => ({
   name: '',
   email: '',
-  service: service || 'Consulta general',
+  reason: 'Oportunidad laboral',
   message: '',
 })
 
@@ -30,24 +26,14 @@ const labelClass =
   'block text-[11px] sm:text-[10px] font-pixel font-medium uppercase tracking-wider text-retro-muted mb-2'
 
 export default function ContactForm({
-  defaultService = '',
-  requestKey = 0,
   source = 'Portfolio',
   submitLabel = 'Enviar mensaje',
 }) {
-  const [form, setForm] = useState(() => initialForm(defaultService))
+  const [form, setForm] = useState(() => initialForm())
   const [status, setStatus] = useState('idle')
   const [error, setError] = useState('')
 
   const prefix = `contact-${source.toLowerCase().replace(/\s+/g, '-')}`
-
-  useEffect(() => {
-    if (!defaultService) return
-
-    setForm((current) => ({ ...current, service: defaultService }))
-    setStatus('idle')
-    setError('')
-  }, [defaultService, requestKey])
 
   const updateField = (event) => {
     const { name, value } = event.target
@@ -74,9 +60,9 @@ export default function ContactForm({
           name: form.name.trim(),
           email: form.email.trim(),
           _replyto: form.email.trim(),
-          service: form.service,
+          reason: form.reason,
           message: form.message.trim(),
-          _subject: `Nuevo mensaje desde ${source} - ${form.service}`,
+          _subject: `Nuevo mensaje desde ${source} - ${form.reason}`,
           _template: 'table',
           _captcha: 'false',
           _honey: honey,
@@ -116,7 +102,7 @@ export default function ContactForm({
         <button
           type="button"
           onClick={() => {
-            setForm(initialForm(defaultService))
+            setForm(initialForm())
             setStatus('idle')
             setError('')
           }}
@@ -167,17 +153,17 @@ export default function ContactForm({
       </div>
 
       <div>
-        <label htmlFor={`${prefix}-service`} className={labelClass}>
-          Servicio de interés
+        <label htmlFor={`${prefix}-reason`} className={labelClass}>
+          Motivo de contacto
         </label>
         <select
-          id={`${prefix}-service`}
-          name="service"
-          value={form.service}
+          id={`${prefix}-reason`}
+          name="reason"
+          value={form.reason}
           onChange={updateField}
           className={inputClass}
         >
-          {serviceOptions.map((option) => (
+          {reasonOptions.map((option) => (
             <option key={option} value={option} className="bg-retro-surface">
               {option}
             </option>
@@ -196,7 +182,7 @@ export default function ContactForm({
           onChange={updateField}
           required
           rows={4}
-          placeholder="Contame qué necesitas..."
+          placeholder="Contame sobre la vacante, el rol o la oportunidad..."
           className={`${inputClass} resize-none`}
         />
       </div>

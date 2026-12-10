@@ -48,7 +48,7 @@ export default function Hero() {
                   className="inline-flex items-center gap-2 text-[11px] sm:text-xs font-pixel uppercase tracking-[0.16em] text-brand-300 mb-3"
                 >
                   <span className="w-2 h-2 rounded-full bg-brand-400 shadow-[0_0_0_4px_rgba(61,220,151,0.12)]" aria-hidden="true" />
-                  Disponible para proyectos
+                  Abierto a oportunidades laborales
                 </motion.p>
 
                 <motion.h1
@@ -75,7 +75,7 @@ export default function Hero() {
                   transition={{ duration: 0.4, delay: 0.42 }}
                   className="text-[15px] sm:text-base text-retro-muted leading-relaxed mb-5 max-w-2xl"
                 >
-                  Diseño y desarrollo aplicaciones web para emprendedores y comerciantes que necesitan optimizar sus procesos y aumentar sus ventas, con foco en ahorrar tiempo y dinero.
+                  Combino análisis de sistemas y desarrollo fullstack para construir aplicaciones web claras y mantenibles. Disfruto entender el problema, definir requisitos y llevar la solución a producción con React, Django/FastAPI y PostgreSQL.
                 </motion.p>
 
                 <motion.div

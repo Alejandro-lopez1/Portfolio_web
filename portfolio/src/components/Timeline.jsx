@@ -22,23 +22,23 @@ const timelineData = [
   {
     year: '2024 - Actualidad',
     type: 'Proyecto propio',
-    title: 'Emprendedor / gestión de operaciones',
+    title: 'Gestión de operaciones en emprendimientos propios',
     company: 'Negocios propios',
     description:
-      'Gestión de operaciones comerciales (inventario, proveedores, atención al cliente) en emprendimientos propios.',
+      'Gestión de inventario, proveedores y atención al cliente, incorporando una mirada operativa útil para el análisis de procesos.',
   },
   {
     year: '2022 - Actualidad',
-    type: 'Freelance',
-    title: 'Desarrollador Fullstack',
-    company: 'Proyectos propios y para clientes',
+    type: 'Experiencia',
+    title: 'Desarrollador Fullstack (proyectos independientes)',
+    company: 'Proyectos propios y colaboraciones',
     description:
-      'Desarrollo de aplicaciones web con React, Django/FastAPI y PostgreSQL, desde el relevamiento hasta el deploy.',
+      'Desarrollo de aplicaciones web con React, Django/FastAPI y PostgreSQL, participando desde el relevamiento y la definición hasta el deploy.',
   },
 ]
 
 const typeStyles = {
-  Freelance: 'bg-brand-500/15 text-brand-300 border-brand-500/30',
+  Experiencia: 'bg-brand-500/15 text-brand-300 border-brand-500/30',
   'Proyecto propio': 'bg-emerald-500/10 text-emerald-300 border-emerald-500/30',
   Formación: 'bg-sky-500/10 text-sky-300 border-sky-500/30',
   'En paralelo': 'bg-amber-500/10 text-amber-300 border-amber-500/30',
@@ -94,9 +94,7 @@ export default function TimelineSection() {
                     <p className="text-sm sm:text-xs text-retro-muted leading-relaxed font-sans">
                       {item.description}
                     </p>
-                    <p className="text-[13px] sm:text-[11px] text-retro-muted/90 leading-relaxed font-sans mt-3 border-t border-retro-border/60 pt-3">
-                      {item.evidence}
-                    </p>
+
                   </div>
                 </div>
               </motion.div>

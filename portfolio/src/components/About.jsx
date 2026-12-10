@@ -48,15 +48,15 @@ export default function About() {
             <div className="p-5 sm:p-6 space-y-4">
               <p className="text-[15px] sm:text-sm text-retro-text leading-relaxed">
                 Soy Alejandro López, desarrollador fullstack y estudiante de la
-                Tecnicatura Superior en Programación y Análisis de Sistemas. Mi
-                foco está en crear aplicaciones web claras, mantenibles y útiles
-                para el día a día de un negocio o equipo.
+                Tecnicatura Superior en Programación y Análisis de Sistemas. Me
+                interesa participar en equipos donde pueda aportar tanto en la
+                comprensión del problema como en la construcción de la solución.
               </p>
               <p className="text-[15px] sm:text-sm text-retro-muted leading-relaxed">
                 Trabajo con React/TypeScript en frontend y Django/FastAPI +
                 PostgreSQL en backend. También aplico análisis de datos (Python,
                 SQL) cuando el proyecto necesita métricas o reportes para tomar
-                decisiones.
+                decisiones, conectando la mirada técnica con la necesidad del negocio.
               </p>
 
               <div className="pt-3 border-t border-retro-border space-y-2.5">

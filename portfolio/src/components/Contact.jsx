@@ -36,12 +36,12 @@ const contacts = [
   },
 ]
 
-export default function Contact({ quoteRequest = { service: '', id: 0 } }) {
+export default function Contact() {
   return (
     <Section
       id="contact"
       title="Contacto"
-      subtitle="Contame tu proyecto o la vacante que querés cubrir. Te respondo con una propuesta clara."
+      subtitle="Si tenés una vacante o una oportunidad que encaje con mi perfil, escribime y conversemos."
     >
       <div className="max-w-5xl mx-auto grid lg:grid-cols-2 gap-6 items-start">
         <Window title="contact_info.sh" variant="terminal">
@@ -149,11 +149,9 @@ export default function Contact({ quoteRequest = { service: '', id: 0 } }) {
           <Window title="contacto.form">
             <div className="p-5 sm:p-6">
               <p className="text-sm sm:text-xs text-retro-muted mb-4 leading-relaxed">
-                Preferís escribir directo? Usá el email o WhatsApp. Si querés, dejame un mensaje por acá.
+                ¿Preferís escribir directo? Usá el email o WhatsApp. Si querés, dejame un mensaje por acá.
               </p>
               <ContactForm
-                defaultService={quoteRequest.service}
-                requestKey={quoteRequest.id}
                 source="Contacto"
                 submitLabel="Enviar mensaje"
               />
