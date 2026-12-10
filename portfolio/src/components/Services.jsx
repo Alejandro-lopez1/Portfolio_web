@@ -187,6 +187,13 @@ export default function Services() {
                 </motion.div>
               ))}
             </div>
+
+            <p className="mt-6 pt-4 border-t border-retro-border text-[11px] sm:text-xs text-retro-muted leading-relaxed">
+              <span className="font-pixel text-brand-400">IA como apoyo:</span>{' '}
+              uso herramientas de IA para borradores de documentación, exploración de
+              alternativas y tareas repetitivas de implementación, con revisión técnica
+              y validación propia antes de integrar cambios.
+            </p>
           </div>
         </Window>
       </div>

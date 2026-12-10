@@ -58,6 +58,12 @@ export default function About() {
                 SQL) cuando el proyecto necesita métricas o reportes para tomar
                 decisiones, conectando la mirada técnica con la necesidad del negocio.
               </p>
+              <p className="text-[15px] sm:text-sm text-retro-muted leading-relaxed">
+                Incorporo herramientas de IA en mi flujo de trabajo para acelerar
+                documentación técnica, prototipado y tareas repetitivas de código,
+                usando las sugerencias como apoyo y validando siempre las decisiones,
+                la implementación y el comportamiento final de la solución.
+              </p>
 
               <div className="pt-3 border-t border-retro-border space-y-2.5">
                 {facts.map((fact) => (
